@@ -64512,7 +64512,7 @@
         "es_arg": false,
         "ranking": 9999,
         "pais": "",
-        "last_update": "2026-10-30"
+        "last_update": "2026-12-02"
     },
     "105772": {
         "es_arg": false,
@@ -114348,6 +114348,12 @@
         "es_arg": false,
         "ranking": 1399,
         "pais": "Tunisia",
+        "last_update": "2026-12-02"
+    },
+    "112710": {
+        "es_arg": false,
+        "ranking": 9999,
+        "pais": "",
         "last_update": "2026-12-02"
     }
 }
