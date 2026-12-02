@@ -1,6 +1,6 @@
 {
   "_version": 2,
-  "ultima_actualizacion": "2026-12-02 06:21:58",
+  "ultima_actualizacion": "2026-12-02 15:49:12",
   "dias": {
     "2026-12-02": {
       "12184010": {
@@ -13,6 +13,66 @@
         "estado": "Finished",
         "tweets": [
           "¡A OCTAVOS, J. B. OTEGUI! 🇦🇷🔥\n\nJ. B. Otegui venció a F. Valle 🇮🇹 por 6-1 y 6-2 en 16avos de final.\n\n¡A seguir por este camino! Gran partido 💪🇦🇷 #ITFAntalya10"
+        ]
+      },
+      "12183728": {
+        "event_key": "12183728",
+        "timestamp": "2026-12-02 15:49:12",
+        "torneo": "Temuco",
+        "ronda": "Temuco - 1/8-finals",
+        "jugadores": "C. M. Zarate vs M. Kuhar",
+        "resultado": "2 - 0",
+        "estado": "Finished",
+        "tweets": [
+          "¡GRAN PASO EN TEMUCO! 🇦🇷💪\n\nC. M. Zarate le ganó a M. Kuhar 🇺🇸 por 6-1 y 6-2 en 8vos de final.\n\nPartidazo y pasaje a la próxima ronda. ¡Vamos con todo! 💪🔥 #ChallengerTemuco"
+        ]
+      },
+      "12183976": {
+        "event_key": "12183976",
+        "timestamp": "2026-12-02 15:49:12",
+        "torneo": "Quito",
+        "ronda": "Quito - 1/8-finals",
+        "jugadores": "J. Riera vs C. Alves",
+        "resultado": "2 - 0",
+        "estado": "Finished",
+        "tweets": [
+          "SIII JULIA RIERA!!! 🇦🇷\n\nJulia Riera venció a C. Alves 🇧🇷 por 6-4 y 6-1 en Octavos de final.\n\nSólido nivel para meterse en la siguiente instancia 🇦🇷 #ChallengerQuito"
+        ]
+      },
+      "12184086": {
+        "event_key": "12184086",
+        "timestamp": "2026-12-02 15:49:12",
+        "torneo": "W15 Antalya 10",
+        "ronda": "W15 Antalya 10 - 1/16-finals",
+        "jugadores": "S. Kenzhibayeva vs V. A. Bruno",
+        "resultado": "1 - 2",
+        "estado": "Finished",
+        "tweets": [
+          "¡A OCTAVOS, V. A. BRUNO! 🇦🇷🔥\n\nV. A. Bruno le ganó a S. Kenzhibayeva 🇰🇿 por 7-6(7), 1-6 y 7-5 en 16avos de final.\n\nPartidazo y pasaje a la próxima ronda. ¡Vamos con todo! 💪🔥 #ITFAntalya10"
+        ]
+      },
+      "12184204": {
+        "event_key": "12184204",
+        "timestamp": "2026-12-02 15:49:12",
+        "torneo": "M15 Lima",
+        "ronda": null,
+        "jugadores": "L. C. Castro vs K. Vakili",
+        "resultado": "2 - 0",
+        "estado": "Finished",
+        "tweets": [
+          "🇦🇷 Balance del día en el ITF M15 Lima:\n\n✅ L. C. Castro superó a K. Vakili 🇺🇸 por 6-3, 6-1.\n✅ G. Zeitune derrotó a F. Zavalaga Uculmana 🇵🇪 por 6-3, 6-3.\n\n¡Jornada perfecta para el tenis argentino! 🇦🇷🔥 #ITFLima"
+        ]
+      },
+      "12184207": {
+        "event_key": "12184207",
+        "timestamp": "2026-12-02 15:49:12",
+        "torneo": "M15 Lima",
+        "ronda": null,
+        "jugadores": "G. Zeitune vs F. Zavalaga Uculmana",
+        "resultado": "2 - 0",
+        "estado": "Finished",
+        "tweets": [
+          "🇦🇷 Balance del día en el ITF M15 Lima:\n\n✅ L. C. Castro superó a K. Vakili 🇺🇸 por 6-3, 6-1.\n✅ G. Zeitune derrotó a F. Zavalaga Uculmana 🇵🇪 por 6-3, 6-3.\n\n¡Jornada perfecta para el tenis argentino! 🇦🇷🔥 #ITFLima"
         ]
       }
     }
