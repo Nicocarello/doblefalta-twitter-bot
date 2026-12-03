@@ -1,6 +1,6 @@
 {
   "_version": 2,
-  "ultima_actualizacion": "2026-12-03 09:23:50",
+  "ultima_actualizacion": "2026-12-03 12:46:41",
   "dias": {
     "2026-12-02": {
       "12184010": {
@@ -159,6 +159,18 @@
         "estado": "Finished",
         "tweets": [
           "¡ENORME VICTORIA! 👏🇦🇷\n\nJ. B. Otegui se impuso ante G. Misasi 🇮🇹 por 3-6, 6-4 y 6-2 en Octavos de final.\n\nTerrible partido 💪🇦🇷 #ITFAntalya10"
+        ]
+      },
+      "12184529": {
+        "event_key": "12184529",
+        "timestamp": "2026-12-03 12:46:41",
+        "torneo": "M15 Lima",
+        "ronda": "M15 Lima - 1/8-finals",
+        "jugadores": "M. Plunger vs L. C. Castro",
+        "resultado": "0 - 0",
+        "estado": "Retired",
+        "tweets": [
+          "RETIRO POR LESIÓN ❌\n\nL. C. Castro debió retirarse ante M. Plunger 🇮🇹 (3-0) y se despidió del ITF M15 Lima.\n\nDura noticia para los nuestros. ¡A recuperarse pronto! 🇦🇷💪 #ITFLima"
         ]
       }
     }
