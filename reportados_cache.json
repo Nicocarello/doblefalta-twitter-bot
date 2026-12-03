@@ -1,6 +1,6 @@
 {
   "_version": 2,
-  "ultima_actualizacion": "2026-12-02 21:01:25",
+  "ultima_actualizacion": "2026-12-03 09:23:50",
   "dias": {
     "2026-12-02": {
       "12184010": {
@@ -133,6 +133,32 @@
         "estado": "Finished",
         "tweets": [
           "¡GRAN PASO EN M15 LIMA! 🇦🇷💪\n\nM. Carballo venció a M. Hornung 🇩🇪 por 7-6(12) y 6-3 en 16avos de final.\n\nPartidazo y pasaje a la próxima ronda. ¡Vamos con todo! 💪🔥 #ITFLima"
+        ]
+      }
+    },
+    "2026-12-03": {
+      "12184339": {
+        "event_key": "12184339",
+        "timestamp": "2026-12-03 09:23:50",
+        "torneo": "W15 Antalya 10",
+        "ronda": "W15 Antalya 10 - 1/8-finals",
+        "jugadores": "S. Noguchi vs V. A. Bruno",
+        "resultado": "2 - 1",
+        "estado": "Finished",
+        "tweets": [
+          "TROPIEZO EN W15 ANTALYA 10 🇦🇷\n\nV. A. Bruno no pudo ante S. Noguchi 🇯🇵 por 3-6, 6-0 y 6-0 en Octavos.\n\nNo se pudo dar hoy 🇦🇷 #ITFAntalya10"
+        ]
+      },
+      "12184381": {
+        "event_key": "12184381",
+        "timestamp": "2026-12-03 09:23:50",
+        "torneo": "M15 Antalya 10",
+        "ronda": "M15 Antalya 10 - 1/8-finals",
+        "jugadores": "G. Misasi vs J. B. Otegui",
+        "resultado": "1 - 2",
+        "estado": "Finished",
+        "tweets": [
+          "¡ENORME VICTORIA! 👏🇦🇷\n\nJ. B. Otegui se impuso ante G. Misasi 🇮🇹 por 3-6, 6-4 y 6-2 en Octavos de final.\n\nTerrible partido 💪🇦🇷 #ITFAntalya10"
         ]
       }
     }
