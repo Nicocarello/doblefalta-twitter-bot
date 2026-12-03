@@ -1,6 +1,6 @@
 {
   "_version": 2,
-  "ultima_actualizacion": "2026-12-03 12:46:41",
+  "ultima_actualizacion": "2026-12-03 19:33:16",
   "dias": {
     "2026-12-02": {
       "12184010": {
@@ -171,6 +171,141 @@
         "estado": "Retired",
         "tweets": [
           "RETIRO POR LESIÓN ❌\n\nL. C. Castro debió retirarse ante M. Plunger 🇮🇹 (3-0) y se despidió del ITF M15 Lima.\n\nDura noticia para los nuestros. ¡A recuperarse pronto! 🇦🇷💪 #ITFLima"
+        ]
+      },
+      "12183965": {
+        "event_key": "12183965",
+        "timestamp": "2026-12-03 19:33:15",
+        "torneo": "Bogota 4",
+        "ronda": "Bogota 2 - 1/8-finals",
+        "jugadores": "F. Mena vs L. Claverie",
+        "resultado": "2 - 0",
+        "estado": "Finished",
+        "tweets": [
+          "🇦🇷 Balance del día en el Challenger Bogota 4:\n\n✅ Facundo Mena venció a L. Claverie 🇮🇹 por 6-4, 6-4 en Octavos.\n✅ V. Aboian derrotó a J. A. Rodriguez 🇨🇴 por 3-6, 6-4, 6-3 en Octavos.\n\n¡Jornada perfecta para el tenis argentino! 🇦🇷🔥 #ChallengerBogota4"
+        ]
+      },
+      "12184201": {
+        "event_key": "12184201",
+        "timestamp": "2026-12-03 19:33:15",
+        "torneo": "Bogota 4",
+        "ronda": "Bogota 2 - 1/8-finals",
+        "jugadores": "V. Aboian vs J. A. Rodriguez",
+        "resultado": "2 - 1",
+        "estado": "Finished",
+        "tweets": [
+          "🇦🇷 Balance del día en el Challenger Bogota 4:\n\n✅ Facundo Mena venció a L. Claverie 🇮🇹 por 6-4, 6-4 en Octavos.\n✅ V. Aboian derrotó a J. A. Rodriguez 🇨🇴 por 3-6, 6-4, 6-3 en Octavos.\n\n¡Jornada perfecta para el tenis argentino! 🇦🇷🔥 #ChallengerBogota4"
+        ]
+      },
+      "12183978": {
+        "event_key": "12183978",
+        "timestamp": "2026-12-03 19:33:15",
+        "torneo": "M25 Punta Cana (Dominican Republic)",
+        "ronda": "M25 Punta Cana - 1/8-finals",
+        "jugadores": "J. B. Torres vs A. Gomez Osorio",
+        "resultado": "2 - 0",
+        "estado": "Finished",
+        "tweets": [
+          "SIII J. B. TORRES!!! 🇦🇷\n\nJ. B. Torres derrotó a A. Gomez Osorio por 6-0 y 6-0 en 8vos.\n\n¡A seguir por este camino! Gran partido 💪🇦🇷 #ITFPuntaCanaDominicanRepublic"
+        ]
+      },
+      "12184001": {
+        "event_key": "12184001",
+        "timestamp": "2026-12-03 19:33:16",
+        "torneo": "Temuco",
+        "ronda": "Temuco - 1/8-finals",
+        "jugadores": "I. Dreycopp vs L. Ratti",
+        "resultado": "1 - 2",
+        "estado": "Finished",
+        "tweets": [
+          "🇦🇷 Así le fue a los argentinos hoy en el Challenger Temuco:\n\n🇦🇷 DERBI: L. Ratti derrotó a I. Dreycopp por 4-6, 6-1, 6-1 en Octavos.\n✅ Federico Gómez le ganó a J. Barranco Cosano 🇪🇸 por 7-6(8), 6-4 en Octavos.\n\n¡Jornada perfecta para el tenis argentino! 🇦🇷🔥 #ChallengerTemuco"
+        ]
+      },
+      "12184197": {
+        "event_key": "12184197",
+        "timestamp": "2026-12-03 19:33:16",
+        "torneo": "Temuco",
+        "ronda": "Temuco - 1/8-finals",
+        "jugadores": "F. A. Gomez vs J. Barranco Cosano",
+        "resultado": "2 - 0",
+        "estado": "Finished",
+        "tweets": [
+          "🇦🇷 Así le fue a los argentinos hoy en el Challenger Temuco:\n\n🇦🇷 DERBI: L. Ratti derrotó a I. Dreycopp por 4-6, 6-1, 6-1 en Octavos.\n✅ Federico Gómez le ganó a J. Barranco Cosano 🇪🇸 por 7-6(8), 6-4 en Octavos.\n\n¡Jornada perfecta para el tenis argentino! 🇦🇷🔥 #ChallengerTemuco"
+        ]
+      },
+      "12184215": {
+        "event_key": "12184215",
+        "timestamp": "2026-12-03 19:33:16",
+        "torneo": "ITF M15 Santa Cruz 3 Men",
+        "ronda": "M15 Santa Cruz 3 - 1/16-finals",
+        "jugadores": "R. Amarilla vs O. A. Solis Encinas",
+        "resultado": "2 - 1",
+        "estado": "Finished",
+        "tweets": [
+          "🇦🇷 Resultados de hoy en el ITF M15 Santa Cruz 3 Men:\n\n✅ R. Amarilla superó a O. A. Solis Encinas 🇧🇴 por 6-4, 3-6, 6-0 en 16avos.\n✅ V. Basel superó a R. Eldin 🇫🇷 por 6-2, 6-3 en 16avos.\n\n¡Jornada perfecta para el tenis argentino! 🇦🇷🔥 #ITFM15SantaCruz3Men"
+        ]
+      },
+      "12184217": {
+        "event_key": "12184217",
+        "timestamp": "2026-12-03 19:33:16",
+        "torneo": "ITF M15 Santa Cruz 3 Men",
+        "ronda": "M15 Santa Cruz 3 - 1/16-finals",
+        "jugadores": "R. Eldin vs V. Basel",
+        "resultado": "0 - 2",
+        "estado": "Finished",
+        "tweets": [
+          "🇦🇷 Resultados de hoy en el ITF M15 Santa Cruz 3 Men:\n\n✅ R. Amarilla superó a O. A. Solis Encinas 🇧🇴 por 6-4, 3-6, 6-0 en 16avos.\n✅ V. Basel superó a R. Eldin 🇫🇷 por 6-2, 6-3 en 16avos.\n\n¡Jornada perfecta para el tenis argentino! 🇦🇷🔥 #ITFM15SantaCruz3Men"
+        ]
+      },
+      "12184527": {
+        "event_key": "12184527",
+        "timestamp": "2026-12-03 19:33:16",
+        "torneo": "M15 Lima",
+        "ronda": "M15 Lima - 1/8-finals",
+        "jugadores": "M. Carballo vs N. Lopez",
+        "resultado": "0 - 2",
+        "estado": "Finished",
+        "tweets": [
+          "🇦🇷 Balance del día en el ITF M15 Lima:\n\n❌ M. Carballo no pudo ante N. Lopez 🇨🇭 por 6-2, 6-1 en Octavos.\n✅ S. Pesino derrotó a J. Sabina por 6-1, 6-2 en Octavos.\n\n(1/2) 🧵",
+          "Sigue la lista: 👇\n\n✅ G. Zeitune derrotó a J. Connel 🇬🇧 por 6-3, 6-4 en Octavos.\n\nJornada intensa para la legión. Mañana continúa la acción. 🇦🇷 #ITFLima\n\n(2/2) 🧵"
+        ]
+      },
+      "12184531": {
+        "event_key": "12184531",
+        "timestamp": "2026-12-03 19:33:16",
+        "torneo": "M15 Lima",
+        "ronda": "M15 Lima - 1/8-finals",
+        "jugadores": "S. Pesino vs J. Sabina",
+        "resultado": "2 - 0",
+        "estado": "Finished",
+        "tweets": [
+          "🇦🇷 Balance del día en el ITF M15 Lima:\n\n❌ M. Carballo no pudo ante N. Lopez 🇨🇭 por 6-2, 6-1 en Octavos.\n✅ S. Pesino derrotó a J. Sabina por 6-1, 6-2 en Octavos.\n\n(1/2) 🧵",
+          "Sigue la lista: 👇\n\n✅ G. Zeitune derrotó a J. Connel 🇬🇧 por 6-3, 6-4 en Octavos.\n\nJornada intensa para la legión. Mañana continúa la acción. 🇦🇷 #ITFLima\n\n(2/2) 🧵"
+        ]
+      },
+      "12184532": {
+        "event_key": "12184532",
+        "timestamp": "2026-12-03 19:33:16",
+        "torneo": "M15 Lima",
+        "ronda": "M15 Lima - 1/8-finals",
+        "jugadores": "G. Zeitune vs J. Connel",
+        "resultado": "2 - 0",
+        "estado": "Finished",
+        "tweets": [
+          "🇦🇷 Balance del día en el ITF M15 Lima:\n\n❌ M. Carballo no pudo ante N. Lopez 🇨🇭 por 6-2, 6-1 en Octavos.\n✅ S. Pesino derrotó a J. Sabina por 6-1, 6-2 en Octavos.\n\n(1/2) 🧵",
+          "Sigue la lista: 👇\n\n✅ G. Zeitune derrotó a J. Connel 🇬🇧 por 6-3, 6-4 en Octavos.\n\nJornada intensa para la legión. Mañana continúa la acción. 🇦🇷 #ITFLima\n\n(2/2) 🧵"
+        ]
+      },
+      "12184545": {
+        "event_key": "12184545",
+        "timestamp": "2026-12-03 19:33:16",
+        "torneo": "W15 Lima",
+        "ronda": "W15 Lima - 1/8-finals",
+        "jugadores": "L. Moyano vs M. Zharkikh",
+        "resultado": "2 - 0",
+        "estado": "Finished",
+        "tweets": [
+          "¡ENORME VICTORIA! 👏🇦🇷\n\nL. Moyano superó a M. Zharkikh por 6-2 y 6-3 en 8vos.\n\nSólido nivel para meterse en la siguiente instancia 🇦🇷 #ITFLima"
         ]
       }
     }
