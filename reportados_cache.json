@@ -1,6 +1,6 @@
 {
   "_version": 2,
-  "ultima_actualizacion": "2026-12-04 17:25:38",
+  "ultima_actualizacion": "2026-12-04 18:08:07",
   "dias": {
     "2026-12-02": {
       "12184010": {
@@ -604,6 +604,18 @@
         "estado": "Finished",
         "tweets": [
           "🇦🇷 Balance del día en el ITF M15 Santa Cruz 3 Men:\n\n✅ J. Cundom derrotó a A. Blanchar 🇪🇸 por 6-3, 6-3 en Octavos.\n❌ F. Alberca no pudo ante A. E. Cuellar Lorberg 🇧🇴 por 6-2, 7-6(7) en Octavos.\n\nCon una de cal y una de arena, así cerramos la jornada. 🇦🇷 #ITFM15SantaCruz3Men"
+        ]
+      },
+      "12184798": {
+        "event_key": "12184798",
+        "timestamp": "2026-12-04 18:08:07",
+        "torneo": "ITF M15 Santa Cruz 3 Men",
+        "ronda": null,
+        "jugadores": "L. Rocha vs V. Basel",
+        "resultado": "0 - 2",
+        "estado": "Finished",
+        "tweets": [
+          "🇦🇷 DERBI ALBICELESTE: ¡TRIUNFO DE V. BASEL! 👏\n\nEn un gran cruce argentino en el ITF M15 Santa Cruz 3 Men, V. Basel venció a L. Rocha por 6-2.\n\n¡Gran partido de ambos compatriotas! 👏 #ITFM15SantaCruz3Men"
         ]
       }
     }
