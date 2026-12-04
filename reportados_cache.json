@@ -1,6 +1,6 @@
 {
   "_version": 2,
-  "ultima_actualizacion": "2026-12-04 08:49:25",
+  "ultima_actualizacion": "2026-12-04 15:50:02",
   "dias": {
     "2026-12-02": {
       "12184010": {
@@ -409,6 +409,141 @@
         "estado": "Finished",
         "tweets": [
           "NO SE PUDO DAR 🇦🇷\n\nJ. B. Otegui no pudo ante M. Todoran 🇷🇴 por 6-1 en Cuartos.\n\nPunto final en M15 Antalya 10. ¡A recargar y no aflojar! 💪🇦🇷 #ITFAntalya10"
+        ]
+      },
+      "12184378": {
+        "event_key": "12184378",
+        "timestamp": "2026-12-04 15:50:01",
+        "torneo": "Quito",
+        "ronda": "Quito - Quarter-finals",
+        "jugadores": "J. Riera vs I. Oz",
+        "resultado": "0 - 2",
+        "estado": "Finished",
+        "tweets": [
+          "TROPIEZO EN QUITO 🇦🇷\n\nJulia Riera perdió ante I. Oz por 6-3 y 6-2 en Cuartos de final.\n\nPunto final en Quito. ¡A recargar y no aflojar! 💪🇦🇷 #ChallengerQuito"
+        ]
+      },
+      "12184478": {
+        "event_key": "12184478",
+        "timestamp": "2026-12-04 15:50:01",
+        "torneo": "Temuco",
+        "ronda": "Temuco - Quarter-finals",
+        "jugadores": "G. Villanueva vs P. A. Saraiva Dos Santos",
+        "resultado": "2 - 0",
+        "estado": "Finished",
+        "tweets": [
+          "Resultados de Cuartos de final en el Challenger Temuco: 🇦🇷\n\n✅ Gonza Villanueva venció a P. A. Saraiva Dos Santos 🇧🇷 por 7-5, 6-1 en Cuartos.\n🇦🇷 DERBI: Federico Gómez le ganó a L. Ratti por 6-2, 6-4 en Cuartos.\n\nGran día para los nuestros. ¡Vamos por más! 👏 #ChallengerTemuco"
+        ]
+      },
+      "12184618": {
+        "event_key": "12184618",
+        "timestamp": "2026-12-04 15:50:01",
+        "torneo": "Temuco",
+        "ronda": "Temuco - Quarter-finals",
+        "jugadores": "F. A. Gomez vs L. Ratti",
+        "resultado": "2 - 0",
+        "estado": "Finished",
+        "tweets": [
+          "Resultados de Cuartos de final en el Challenger Temuco: 🇦🇷\n\n✅ Gonza Villanueva venció a P. A. Saraiva Dos Santos 🇧🇷 por 7-5, 6-1 en Cuartos.\n🇦🇷 DERBI: Federico Gómez le ganó a L. Ratti por 6-2, 6-4 en Cuartos.\n\nGran día para los nuestros. ¡Vamos por más! 👏 #ChallengerTemuco"
+        ]
+      },
+      "12184614": {
+        "event_key": "12184614",
+        "timestamp": "2026-12-04 15:50:01",
+        "torneo": "Bogota 4",
+        "ronda": "Bogota 2 - Quarter-finals",
+        "jugadores": "F. Mena vs R. D. Turcanu",
+        "resultado": "2 - 0",
+        "estado": "Finished",
+        "tweets": [
+          "¡ENORME VICTORIA! 👏🇦🇷\n\nFacu Mena venció a R. D. Turcanu 🇷🇴 por 7-6(7) y 6-2 en 4tos de final.\n\nTerrible partido 💪🇦🇷 #ChallengerBogota4"
+        ]
+      },
+      "12184704": {
+        "event_key": "12184704",
+        "timestamp": "2026-12-04 15:50:01",
+        "torneo": "M25 Punta Cana (Dominican Republic)",
+        "ronda": "M25 Punta Cana - Quarter-finals",
+        "jugadores": "J. B. Torres vs A. Chayka",
+        "resultado": "2 - 0",
+        "estado": "Finished",
+        "tweets": [
+          "¡GRAN PASO EN M25 PUNTA CANA (DOMINICAN REPUBLIC)! 🇦🇷💪\n\nJ. B. Torres superó a A. Chayka por 6-3 y 6-3 en Cuartos de final.\n\nTerrible partido 💪🇦🇷 #ITFPuntaCanaDominicanRepublic"
+        ]
+      },
+      "12184725": {
+        "event_key": "12184725",
+        "timestamp": "2026-12-04 15:50:02",
+        "torneo": "M15 Lima",
+        "ronda": "M15 Lima - Quarter-finals",
+        "jugadores": "M. Plunger vs G. Zeitune",
+        "resultado": "1 - 2",
+        "estado": "Finished",
+        "tweets": [
+          "Resultados de Cuartos de final en el ITF M15 Lima: 🇦🇷\n\n✅ G. Zeitune superó a M. Plunger 🇮🇹 por 7-5, 3-6, 6-4 en Cuartos.\n❌ S. Pesino cayó ante N. Lopez 🇨🇭 por 6-3, 6-0 en Cuartos.\n\nJornada intensa para la legión. Mañana continúa la acción. 🇦🇷 #ITFLima"
+        ]
+      },
+      "12184726": {
+        "event_key": "12184726",
+        "timestamp": "2026-12-04 15:50:02",
+        "torneo": "M15 Lima",
+        "ronda": "M15 Lima - Quarter-finals",
+        "jugadores": "S. Pesino vs N. Lopez",
+        "resultado": "0 - 2",
+        "estado": "Finished",
+        "tweets": [
+          "Resultados de Cuartos de final en el ITF M15 Lima: 🇦🇷\n\n✅ G. Zeitune superó a M. Plunger 🇮🇹 por 7-5, 3-6, 6-4 en Cuartos.\n❌ S. Pesino cayó ante N. Lopez 🇨🇭 por 6-3, 6-0 en Cuartos.\n\nJornada intensa para la legión. Mañana continúa la acción. 🇦🇷 #ITFLima"
+        ]
+      },
+      "12184731": {
+        "event_key": "12184731",
+        "timestamp": "2026-12-04 15:50:02",
+        "torneo": "W15 Lima",
+        "ronda": "W15 Lima - Quarter-finals",
+        "jugadores": "L. Moyano vs G. Leslie",
+        "resultado": "2 - 0",
+        "estado": "Finished",
+        "tweets": [
+          "¡ENORME VICTORIA! 👏🇦🇷\n\nL. Moyano se impuso ante G. Leslie por 6-2 y 6-3 en 4tos.\n\n¡A seguir por este camino! Gran partido 💪🇦🇷 #ITFLima"
+        ]
+      },
+      "12184736": {
+        "event_key": "12184736",
+        "timestamp": "2026-12-04 15:50:02",
+        "torneo": "ITF M15 Santa Cruz 3 Men",
+        "ronda": "M15 Santa Cruz 3 - 1/8-finals",
+        "jugadores": "R. Amarilla vs V. Basel",
+        "resultado": "0 - 2",
+        "estado": "Finished",
+        "tweets": [
+          "🇦🇷 Resultados de hoy en el ITF M15 Santa Cruz 3 Men:\n\n🇦🇷 DERBI: V. Basel superó a R. Amarilla por 6-4, 6-1 en Octavos.\n✅ Feli de Dios superó a V. Bini 🇧🇷 por 6-4, 2-6, 6-2 en Octavos.\n\n(1/2) 🧵",
+          "Sigue la lista: 👇\n\n✅ L. Rocha avanzó por retiro de N. Bruna 🇨🇱 (6-1) en Octavos.\n\n¡Pleno de triunfos hoy! A seguir con todo. 🇦🇷💪 #ITFM15SantaCruz3Men\n\n(2/2) 🧵"
+        ]
+      },
+      "12184738": {
+        "event_key": "12184738",
+        "timestamp": "2026-12-04 15:50:02",
+        "torneo": "ITF M15 Santa Cruz 3 Men",
+        "ronda": "M15 Santa Cruz 3 - 1/8-finals",
+        "jugadores": "F. De Dios vs V. Bini",
+        "resultado": "2 - 1",
+        "estado": "Finished",
+        "tweets": [
+          "🇦🇷 Resultados de hoy en el ITF M15 Santa Cruz 3 Men:\n\n🇦🇷 DERBI: V. Basel superó a R. Amarilla por 6-4, 6-1 en Octavos.\n✅ Feli de Dios superó a V. Bini 🇧🇷 por 6-4, 2-6, 6-2 en Octavos.\n\n(1/2) 🧵",
+          "Sigue la lista: 👇\n\n✅ L. Rocha avanzó por retiro de N. Bruna 🇨🇱 (6-1) en Octavos.\n\n¡Pleno de triunfos hoy! A seguir con todo. 🇦🇷💪 #ITFM15SantaCruz3Men\n\n(2/2) 🧵"
+        ]
+      },
+      "12184739": {
+        "event_key": "12184739",
+        "timestamp": "2026-12-04 15:50:02",
+        "torneo": "ITF M15 Santa Cruz 3 Men",
+        "ronda": "M15 Santa Cruz 3 - 1/8-finals",
+        "jugadores": "N. Bruna vs L. Rocha",
+        "resultado": "0 - 1",
+        "estado": "Retired",
+        "tweets": [
+          "🇦🇷 Resultados de hoy en el ITF M15 Santa Cruz 3 Men:\n\n🇦🇷 DERBI: V. Basel superó a R. Amarilla por 6-4, 6-1 en Octavos.\n✅ Feli de Dios superó a V. Bini 🇧🇷 por 6-4, 2-6, 6-2 en Octavos.\n\n(1/2) 🧵",
+          "Sigue la lista: 👇\n\n✅ L. Rocha avanzó por retiro de N. Bruna 🇨🇱 (6-1) en Octavos.\n\n¡Pleno de triunfos hoy! A seguir con todo. 🇦🇷💪 #ITFM15SantaCruz3Men\n\n(2/2) 🧵"
         ]
       }
     }
