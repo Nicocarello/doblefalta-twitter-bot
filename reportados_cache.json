@@ -1,6 +1,6 @@
 {
   "_version": 2,
-  "ultima_actualizacion": "2026-12-03 23:57:18",
+  "ultima_actualizacion": "2026-12-04 05:55:50",
   "dias": {
     "2026-12-02": {
       "12184010": {
@@ -357,6 +357,46 @@
         "estado": "Finished",
         "tweets": [
           "¡GRAN PASO EN TEMUCO! 🇦🇷💪\n\nN. Kicker derrotó a A. Vasquez 🇩🇪 por 7-6(9) y 6-3 en Octavos.\n\n¡A seguir por este camino! Gran partido 💪🇦🇷 #ChallengerTemuco"
+        ]
+      }
+    },
+    "2026-12-04": {
+      "12184221": {
+        "event_key": "12184221",
+        "timestamp": "2026-12-04 05:55:50",
+        "torneo": "ITF M15 Santa Cruz 3 Men",
+        "ronda": "M15 Santa Cruz 3 - 1/16-finals",
+        "jugadores": "A. Bejarano vs F. Faigenbaum",
+        "resultado": "2 - 1",
+        "estado": "Finished",
+        "tweets": [
+          "🇦🇷 Resultados de hoy en el ITF M15 Santa Cruz 3 Men:\n\n❌ F. Faigenbaum perdió ante A. Bejarano por 3-6, 7-6(8), 6-4 en 16avos.\n\n(1/2) 🧵",
+          "Sigue la lista: 👇\n\n🇦🇷 DERBI: J. Cundom derrotó a M. Mouilleron Salvo por 6-4, 6-3 en 16avos.\n\nDía difícil en los resultados, pero siempre bancando a los nuestros 🇦🇷 #ITFM15SantaCruz3Men\n\n(2/2) 🧵"
+        ]
+      },
+      "12184222": {
+        "event_key": "12184222",
+        "timestamp": "2026-12-04 05:55:50",
+        "torneo": "ITF M15 Santa Cruz 3 Men",
+        "ronda": "M15 Santa Cruz 3 - 1/16-finals",
+        "jugadores": "J. Cundom vs M. Mouilleron Salvo",
+        "resultado": "2 - 0",
+        "estado": "Finished",
+        "tweets": [
+          "🇦🇷 Resultados de hoy en el ITF M15 Santa Cruz 3 Men:\n\n❌ F. Faigenbaum perdió ante A. Bejarano por 3-6, 7-6(8), 6-4 en 16avos.\n\n(1/2) 🧵",
+          "Sigue la lista: 👇\n\n🇦🇷 DERBI: J. Cundom derrotó a M. Mouilleron Salvo por 6-4, 6-3 en 16avos.\n\nDía difícil en los resultados, pero siempre bancando a los nuestros 🇦🇷 #ITFM15SantaCruz3Men\n\n(2/2) 🧵"
+        ]
+      },
+      "12184494": {
+        "event_key": "12184494",
+        "timestamp": "2026-12-04 05:55:50",
+        "torneo": "W50 Punta Cana (Dominican Republic)",
+        "ronda": "W50 Punta Cana - Quarter-finals",
+        "jugadores": "Gatica/ Pereira vs Fullana/ Vakalapudi",
+        "resultado": "2 - 0",
+        "estado": "Finished",
+        "tweets": [
+          "SIII GATICA/ PEREIRA!!! 🇦🇷\n\nGatica/ Pereira le ganó a Fullana/ Vakalapudi por 6-1 y 6-2 en 4tos de final.\n\n¡A seguir por este camino! Gran partido 💪🇦🇷 #ITFPuntaCanaDominicanRepublic"
         ]
       }
     }
