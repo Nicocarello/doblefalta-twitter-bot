@@ -1,6 +1,6 @@
 {
   "_version": 2,
-  "ultima_actualizacion": "2026-12-05 15:41:00",
+  "ultima_actualizacion": "2026-12-05 16:28:23",
   "dias": {
     "2026-12-02": {
       "12184010": {
@@ -702,6 +702,18 @@
         "estado": "Finished",
         "tweets": [
           "¡ENORME VICTORIA! 👏🇦🇷\n\nV. Basel derrotó a A. E. Cuellar Lorberg 🇧🇴 por 6-2 y 6-2 en Semis.\n\nSólido nivel para meterse en la siguiente instancia 🇦🇷 #ITFM15SantaCruz3Men"
+        ]
+      },
+      "12184872": {
+        "event_key": "12184872",
+        "timestamp": "2026-12-05 16:28:23",
+        "torneo": "W15 Lima",
+        "ronda": "W15 Lima - Semi-finals",
+        "jugadores": "L. Moyano vs I. Barrera Aguirre",
+        "resultado": "2 - 1",
+        "estado": "Finished",
+        "tweets": [
+          "SIII L. MOYANO!!! 🇦🇷\n\nL. Moyano venció a I. Barrera Aguirre 🇺🇸 por 6-7(3), 6-3 y 6-4 en Semis.\n\nPartidazo y pasaje a la próxima ronda. ¡Vamos con todo! 💪🔥 #ITFLima"
         ]
       }
     }
