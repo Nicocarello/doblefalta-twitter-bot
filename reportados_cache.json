@@ -1,6 +1,6 @@
 {
   "_version": 2,
-  "ultima_actualizacion": "2026-12-06 15:35:33",
+  "ultima_actualizacion": "2026-12-06 16:56:56",
   "dias": {
     "2026-12-02": {
       "12184010": {
@@ -824,6 +824,18 @@
         "estado": "Finished",
         "tweets": [
           "🇦🇷 DERBI: ¡VICTORIA PARA FEDERICO GÓMEZ!\n\nEn un gran cruce argentino en Final, Federico Gómez superó a N. Kicker por 7-5 y 7-5.\n\n¡Gran partido de ambos compatriotas! 👏 #ChallengerTemuco"
+        ]
+      },
+      "12185081": {
+        "event_key": "12185081",
+        "timestamp": "2026-12-06 16:56:56",
+        "torneo": "Rio De Janeiro (Brazil) - Qualification",
+        "ronda": null,
+        "jugadores": "T. Martinez vs H. Pissetti Vialle",
+        "resultado": "2 - 0",
+        "estado": "Finished",
+        "tweets": [
+          "¡GRAN PASO EN RIO DE JANEIRO (BRAZIL) - QUALIFICATION! 🇦🇷💪\n\nT. Martinez venció a H. Pissetti Vialle por 6-2 y 6-0 en el Challenger Rio De Janeiro (Brazil) - Qualification.\n\n¡A seguir por este camino! Gran partido 💪🇦🇷 #ChallengerRioDeJaneiroBrazilQualification"
         ]
       }
     }
