@@ -1,6 +1,6 @@
 {
   "_version": 2,
-  "ultima_actualizacion": "2026-12-05 23:38:26",
+  "ultima_actualizacion": "2026-12-06 15:35:33",
   "dias": {
     "2026-12-02": {
       "12184010": {
@@ -762,6 +762,68 @@
         "estado": "Finished",
         "tweets": [
           "🇦🇷 DERBI: ¡VICTORIA PARA N. KICKER!\n\nEn un gran cruce argentino en Semifinales, N. Kicker derrotó a C. M. Zarate por 7-6(7) y 6-4.\n\n¡Gran partido de ambos compatriotas! 👏 #ChallengerTemuco"
+        ]
+      }
+    },
+    "2026-12-06": {
+      "12184997": {
+        "event_key": "12184997",
+        "timestamp": "2026-12-06 15:35:32",
+        "torneo": "M25 Punta Cana (Dominican Republic)",
+        "ronda": "M25 Punta Cana - Final",
+        "jugadores": "J. B. Torres vs A. Nagel",
+        "resultado": "2 - 0",
+        "estado": "Finished",
+        "tweets": [
+          "🏆 CAMPEÓN J. B. TORRES! 🇦🇷🔥\n\nJ. B. Torres venció a A. Nagel 🇫🇷 por 7-6(7) y 6-0 en Final.\n\nCátedra de tenis en la final para levantar el título. ¡Enorme! 🏆🔥 #ITFPuntaCanaDominicanRepublic"
+        ]
+      },
+      "12185068": {
+        "event_key": "12185068",
+        "timestamp": "2026-12-06 15:35:32",
+        "torneo": "ITF M15 Santa Cruz 3 Men",
+        "ronda": "M15 Santa Cruz 3 - Final",
+        "jugadores": "V. Basel vs B. Malla",
+        "resultado": "0 - 2",
+        "estado": "Finished",
+        "tweets": [
+          "SE ESCAPÓ EN LA DEFINICIÓN 🇦🇷\n\nV. Basel no pudo ante B. Malla 🇨🇱 por 7-6(7) y 6-0 en Final.\n\nSe escapó en el cierre, pero fue un torneazo. ¡Frente bien alta! 👏🇦🇷 #ITFM15SantaCruz3Men"
+        ]
+      },
+      "12185071": {
+        "event_key": "12185071",
+        "timestamp": "2026-12-06 15:35:32",
+        "torneo": "W15 Lima",
+        "ronda": "W15 Lima - Final",
+        "jugadores": "L. Moyano vs Y. Lizarazo",
+        "resultado": "2 - 0",
+        "estado": "Finished",
+        "tweets": [
+          "🏆 CAMPEÓN L. MOYANO! 🇦🇷🔥\n\nL. Moyano se impuso ante Y. Lizarazo 🇨🇴 por 6-2 y 7-5 en Final.\n\n¡Semana soñada y trofeo a casa! Salud, campeón. 🏆👏 #ITFLima"
+        ]
+      },
+      "12185083": {
+        "event_key": "12185083",
+        "timestamp": "2026-12-06 15:35:33",
+        "torneo": "Rio De Janeiro (Brazil) - Qualification",
+        "ronda": null,
+        "jugadores": "G. Pinheiro da Cruz Junior vs V. Grippo",
+        "resultado": "0 - 2",
+        "estado": "Finished",
+        "tweets": [
+          "¡ENORME VICTORIA! 👏🇦🇷\n\nValentino Grippo le ganó a G. Pinheiro da Cruz Junior 🇧🇷 por 6-2 y 6-4 en el Challenger Rio De Janeiro (Brazil) - Qualification.\n\nTerrible partido 💪🇦🇷 #ChallengerRioDeJaneiroBrazilQualification"
+        ]
+      },
+      "12185086": {
+        "event_key": "12185086",
+        "timestamp": "2026-12-06 15:35:33",
+        "torneo": "Temuco",
+        "ronda": "Temuco - Final",
+        "jugadores": "F. A. Gomez vs N. Kicker",
+        "resultado": "2 - 0",
+        "estado": "Finished",
+        "tweets": [
+          "🇦🇷 DERBI: ¡VICTORIA PARA FEDERICO GÓMEZ!\n\nEn un gran cruce argentino en Final, Federico Gómez superó a N. Kicker por 7-5 y 7-5.\n\n¡Gran partido de ambos compatriotas! 👏 #ChallengerTemuco"
         ]
       }
     }
