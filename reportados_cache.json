@@ -1,6 +1,6 @@
 {
   "_version": 2,
-  "ultima_actualizacion": "2026-12-06 17:50:18",
+  "ultima_actualizacion": "2026-12-06 18:09:25",
   "dias": {
     "2026-12-02": {
       "12184010": {
@@ -848,6 +848,18 @@
         "estado": "Finished",
         "tweets": [
           "TREMENDO TORNEO, G. ZEITUNE 🇦🇷👏\n\nG. Zeitune cayó ante G. Crivellaro 🇮🇹 por 7-6(7) y 6-2 en Final.\n\nDejó todo en la cancha. 👏🇦🇷 #ITFLima"
+        ]
+      },
+      "12185065": {
+        "event_key": "12185065",
+        "timestamp": "2026-12-06 18:09:25",
+        "torneo": "La Paz (Bolivia) - Qualification",
+        "ronda": "La Paz - Semi-finals",
+        "jugadores": "L. Trigo vs M. Mouilleron Salvo",
+        "resultado": "0 - 2",
+        "estado": "Finished",
+        "tweets": [
+          "SIII M. MOUILLERON SALVO!!! 🇦🇷\n\nM. Mouilleron Salvo venció a L. Trigo 🇧🇴 por 6-1 y 6-0 en Semifinales.\n\n¡A seguir por este camino! Gran partido 💪🇦🇷 #ChallengerLaPazBoliviaQualification"
         ]
       }
     }
