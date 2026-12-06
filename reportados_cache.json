@@ -1,6 +1,6 @@
 {
   "_version": 2,
-  "ultima_actualizacion": "2026-12-05 17:49:06",
+  "ultima_actualizacion": "2026-12-05 23:38:26",
   "dias": {
     "2026-12-02": {
       "12184010": {
@@ -750,6 +750,18 @@
         "estado": "Finished",
         "tweets": [
           "¡ENORME VICTORIA! 👏🇦🇷\n\nG. Zeitune superó a L. Bocchi 🇮🇹 por 6-3 y 6-3 en Semifinales.\n\nPartidazo y pasaje a la próxima ronda. ¡Vamos con todo! 💪🔥 #ITFLima"
+        ]
+      },
+      "12184859": {
+        "event_key": "12184859",
+        "timestamp": "2026-12-05 23:38:26",
+        "torneo": "Temuco",
+        "ronda": "Temuco - Semi-finals",
+        "jugadores": "C. M. Zarate vs N. Kicker",
+        "resultado": "0 - 2",
+        "estado": "Finished",
+        "tweets": [
+          "🇦🇷 DERBI: ¡VICTORIA PARA N. KICKER!\n\nEn un gran cruce argentino en Semifinales, N. Kicker derrotó a C. M. Zarate por 7-6(7) y 6-4.\n\n¡Gran partido de ambos compatriotas! 👏 #ChallengerTemuco"
         ]
       }
     }
