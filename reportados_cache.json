@@ -1,6 +1,6 @@
 {
   "_version": 2,
-  "ultima_actualizacion": "2026-12-06 23:47:37",
+  "ultima_actualizacion": "2026-12-07 20:39:48",
   "dias": {
     "2026-12-02": {
       "12184010": {
@@ -884,6 +884,99 @@
         "estado": "Finished",
         "tweets": [
           "SIII N. HOLLENDER!!! 🇦🇷\n\nN. Hollender se impuso ante L. Sverzut Corsini 🇧🇷 por 6-2 y 6-2 en Semis.\n\nPartidazo y pasaje a la próxima ronda. ¡Vamos con todo! 💪🔥 #ChallengerLaPazBoliviaQualification"
+        ]
+      }
+    },
+    "2026-12-07": {
+      "12185075": {
+        "event_key": "12185075",
+        "timestamp": "2026-12-07 20:39:47",
+        "torneo": "Rio De Janeiro (Brazil) - Qualification",
+        "ronda": "Rio de Janeiro - Semi-finals",
+        "jugadores": "E. Bogo vs J. Cundom",
+        "resultado": "1 - 2",
+        "estado": "Finished",
+        "tweets": [
+          "🏆 Resultados de las FINALES en el Challenger Rio De Janeiro (Brazil) - Qualification: 🇦🇷\n\n✅ J. Cundom le ganó a E. Bogo 🇧🇷 por 1-6, 6-3, 6-1 en Semis.\n✅ F. Tenti venció a T. F. Wong por 6-3, 6-4 en Semis.\n\n(1/2) 🧵",
+          "Sigue la lista: 👇\n\n🇦🇷 DERBI: T. Martinez venció a Valen Grippo por 6-3, 6-2 en Final.\n❌ F. Tenti no pudo ante F. Aguilar Cardozo 🇺🇾 por 6-3, 7-5.\n\nJornada intensa para la legión. Mañana continúa la acción. 🇦🇷 #ChallengerRioDeJaneiroBrazilQualification\n\n(2/2) 🧵"
+        ]
+      },
+      "12185085": {
+        "event_key": "12185085",
+        "timestamp": "2026-12-07 20:39:47",
+        "torneo": "Rio De Janeiro (Brazil) - Qualification",
+        "ronda": "Rio de Janeiro - Semi-finals",
+        "jugadores": "F. Tenti vs T. F. Wong",
+        "resultado": "2 - 0",
+        "estado": "Finished",
+        "tweets": [
+          "🏆 Resultados de las FINALES en el Challenger Rio De Janeiro (Brazil) - Qualification: 🇦🇷\n\n✅ J. Cundom le ganó a E. Bogo 🇧🇷 por 1-6, 6-3, 6-1 en Semis.\n✅ F. Tenti venció a T. F. Wong por 6-3, 6-4 en Semis.\n\n(1/2) 🧵",
+          "Sigue la lista: 👇\n\n🇦🇷 DERBI: T. Martinez venció a Valen Grippo por 6-3, 6-2 en Final.\n❌ F. Tenti no pudo ante F. Aguilar Cardozo 🇺🇾 por 6-3, 7-5.\n\nJornada intensa para la legión. Mañana continúa la acción. 🇦🇷 #ChallengerRioDeJaneiroBrazilQualification\n\n(2/2) 🧵"
+        ]
+      },
+      "12185141": {
+        "event_key": "12185141",
+        "timestamp": "2026-12-07 20:39:47",
+        "torneo": "Rio De Janeiro (Brazil) - Qualification",
+        "ronda": "Rio de Janeiro - Final",
+        "jugadores": "T. Martinez vs V. Grippo",
+        "resultado": "2 - 0",
+        "estado": "Finished",
+        "tweets": [
+          "🏆 Resultados de las FINALES en el Challenger Rio De Janeiro (Brazil) - Qualification: 🇦🇷\n\n✅ J. Cundom le ganó a E. Bogo 🇧🇷 por 1-6, 6-3, 6-1 en Semis.\n✅ F. Tenti venció a T. F. Wong por 6-3, 6-4 en Semis.\n\n(1/2) 🧵",
+          "Sigue la lista: 👇\n\n🇦🇷 DERBI: T. Martinez venció a Valen Grippo por 6-3, 6-2 en Final.\n❌ F. Tenti no pudo ante F. Aguilar Cardozo 🇺🇾 por 6-3, 7-5.\n\nJornada intensa para la legión. Mañana continúa la acción. 🇦🇷 #ChallengerRioDeJaneiroBrazilQualification\n\n(2/2) 🧵"
+        ]
+      },
+      "12185230": {
+        "event_key": "12185230",
+        "timestamp": "2026-12-07 20:39:47",
+        "torneo": "Rio De Janeiro (Brazil) - Qualification",
+        "ronda": null,
+        "jugadores": "F. Tenti vs F. Aguilar Cardozo",
+        "resultado": "0 - 2",
+        "estado": "Finished",
+        "tweets": [
+          "🏆 Resultados de las FINALES en el Challenger Rio De Janeiro (Brazil) - Qualification: 🇦🇷\n\n✅ J. Cundom le ganó a E. Bogo 🇧🇷 por 1-6, 6-3, 6-1 en Semis.\n✅ F. Tenti venció a T. F. Wong por 6-3, 6-4 en Semis.\n\n(1/2) 🧵",
+          "Sigue la lista: 👇\n\n🇦🇷 DERBI: T. Martinez venció a Valen Grippo por 6-3, 6-2 en Final.\n❌ F. Tenti no pudo ante F. Aguilar Cardozo 🇺🇾 por 6-3, 7-5.\n\nJornada intensa para la legión. Mañana continúa la acción. 🇦🇷 #ChallengerRioDeJaneiroBrazilQualification\n\n(2/2) 🧵"
+        ]
+      },
+      "12185125": {
+        "event_key": "12185125",
+        "timestamp": "2026-12-07 20:39:48",
+        "torneo": "La Paz (Bolivia) - Qualification",
+        "ronda": "La Paz - Final",
+        "jugadores": "F. De Dios vs B. Perez",
+        "resultado": "0 - 2",
+        "estado": "Finished",
+        "tweets": [
+          "🏆 Resultados de las FINALES en la Qualy del Challenger La Paz (Bolivia) - Qualification: 🇦🇷\n\n❌ Felipe de Dios perdió ante B. Perez 🇨🇱 por 6-3, 6-4 en Final.\n❌ M. Mouilleron Salvo no pudo ante G. Voelzke 🇺🇸 por 6-4, 6-4 en Final.\n\n(1/2) 🧵",
+          "Sigue la lista: 👇\n\n✅ N. Hollender venció a S. Cooper 🇬🇧 por 6-7(2), 7-6(7), 6-4 en Final.\n\nBalance del día en la cancha. ¡A seguir metiendo! 🇦🇷💪 #ChallengerLaPazBoliviaQualification\n\n(2/2) 🧵"
+        ]
+      },
+      "12185144": {
+        "event_key": "12185144",
+        "timestamp": "2026-12-07 20:39:48",
+        "torneo": "La Paz (Bolivia) - Qualification",
+        "ronda": "La Paz - Final",
+        "jugadores": "G. Voelzke vs M. Mouilleron Salvo",
+        "resultado": "2 - 0",
+        "estado": "Finished",
+        "tweets": [
+          "🏆 Resultados de las FINALES en la Qualy del Challenger La Paz (Bolivia) - Qualification: 🇦🇷\n\n❌ Felipe de Dios perdió ante B. Perez 🇨🇱 por 6-3, 6-4 en Final.\n❌ M. Mouilleron Salvo no pudo ante G. Voelzke 🇺🇸 por 6-4, 6-4 en Final.\n\n(1/2) 🧵",
+          "Sigue la lista: 👇\n\n✅ N. Hollender venció a S. Cooper 🇬🇧 por 6-7(2), 7-6(7), 6-4 en Final.\n\nBalance del día en la cancha. ¡A seguir metiendo! 🇦🇷💪 #ChallengerLaPazBoliviaQualification\n\n(2/2) 🧵"
+        ]
+      },
+      "12185145": {
+        "event_key": "12185145",
+        "timestamp": "2026-12-07 20:39:48",
+        "torneo": "La Paz (Bolivia) - Qualification",
+        "ronda": "La Paz - Final",
+        "jugadores": "S. Cooper vs N. Hollender",
+        "resultado": "1 - 2",
+        "estado": "Finished",
+        "tweets": [
+          "🏆 Resultados de las FINALES en la Qualy del Challenger La Paz (Bolivia) - Qualification: 🇦🇷\n\n❌ Felipe de Dios perdió ante B. Perez 🇨🇱 por 6-3, 6-4 en Final.\n❌ M. Mouilleron Salvo no pudo ante G. Voelzke 🇺🇸 por 6-4, 6-4 en Final.\n\n(1/2) 🧵",
+          "Sigue la lista: 👇\n\n✅ N. Hollender venció a S. Cooper 🇬🇧 por 6-7(2), 7-6(7), 6-4 en Final.\n\nBalance del día en la cancha. ¡A seguir metiendo! 🇦🇷💪 #ChallengerLaPazBoliviaQualification\n\n(2/2) 🧵"
         ]
       }
     }
