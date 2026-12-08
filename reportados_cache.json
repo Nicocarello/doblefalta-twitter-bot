@@ -1,6 +1,6 @@
 {
   "_version": 2,
-  "ultima_actualizacion": "2026-12-08 05:50:18",
+  "ultima_actualizacion": "2026-12-08 09:57:08",
   "dias": {
     "2026-12-02": {
       "12184010": {
@@ -1003,6 +1003,18 @@
         "estado": "Finished",
         "tweets": [
           "🇦🇷 ¡FESTEJA L. J. RODRIGUEZ EN EL DUELO DE COMPATRIOTAS! 🔥\n\nEn un gran cruce argentino en 16avos de final, L. J. Rodriguez superó a Federico Coria por 4-6, 6-3 y 6-1.\n\n¡Gran partido de ambos compatriotas! 👏 #ChallengerRioDeJaneiroBrazilQualification"
+        ]
+      },
+      "12185278": {
+        "event_key": "12185278",
+        "timestamp": "2026-12-08 09:57:08",
+        "torneo": "W15 Antalya 11",
+        "ronda": "W15 Antalya 11 - 1/16-finals",
+        "jugadores": "D. Simionescu vs V. A. Bruno",
+        "resultado": "2 - 0",
+        "estado": "Finished",
+        "tweets": [
+          "SE ESCAPÓ EN EL FINAL 🇦🇷\n\nV. A. Bruno perdió ante D. Simionescu 🇷🇴 por 6-4 y 6-1 en 16avos de final.\n\nSe luchó hasta el final. ¡A levantar la cabeza y seguir! 🇦🇷 #ITFAntalya11"
         ]
       }
     }
