@@ -1,6 +1,6 @@
 {
   "_version": 2,
-  "ultima_actualizacion": "2026-12-07 23:28:37",
+  "ultima_actualizacion": "2026-12-08 05:50:18",
   "dias": {
     "2026-12-02": {
       "12184010": {
@@ -989,6 +989,20 @@
         "estado": "Finished",
         "tweets": [
           "¡ENORME VICTORIA! 👏🇦🇷\n\nJ. Cundom derrotó a V. H. Remondy Pagotto 🇧🇷 por 5-7, 6-4 y 6-3 en Final.\n\nTerrible partido 💪🇦🇷 #ChallengerRioDeJaneiroBrazilQualification"
+        ]
+      }
+    },
+    "2026-12-08": {
+      "12185107": {
+        "event_key": "12185107",
+        "timestamp": "2026-12-08 05:50:18",
+        "torneo": "Rio De Janeiro (Brazil) - Qualification",
+        "ronda": "Rio de Janeiro - 1/16-finals",
+        "jugadores": "L. J. Rodriguez vs F. Coria",
+        "resultado": "2 - 1",
+        "estado": "Finished",
+        "tweets": [
+          "🇦🇷 ¡FESTEJA L. J. RODRIGUEZ EN EL DUELO DE COMPATRIOTAS! 🔥\n\nEn un gran cruce argentino en 16avos de final, L. J. Rodriguez superó a Federico Coria por 4-6, 6-3 y 6-1.\n\n¡Gran partido de ambos compatriotas! 👏 #ChallengerRioDeJaneiroBrazilQualification"
         ]
       }
     }
