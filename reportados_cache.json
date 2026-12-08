@@ -1,6 +1,6 @@
 {
   "_version": 2,
-  "ultima_actualizacion": "2026-12-07 20:39:48",
+  "ultima_actualizacion": "2026-12-07 23:28:37",
   "dias": {
     "2026-12-02": {
       "12184010": {
@@ -977,6 +977,18 @@
         "tweets": [
           "🏆 Resultados de las FINALES en la Qualy del Challenger La Paz (Bolivia) - Qualification: 🇦🇷\n\n❌ Felipe de Dios perdió ante B. Perez 🇨🇱 por 6-3, 6-4 en Final.\n❌ M. Mouilleron Salvo no pudo ante G. Voelzke 🇺🇸 por 6-4, 6-4 en Final.\n\n(1/2) 🧵",
           "Sigue la lista: 👇\n\n✅ N. Hollender venció a S. Cooper 🇬🇧 por 6-7(2), 7-6(7), 6-4 en Final.\n\nBalance del día en la cancha. ¡A seguir metiendo! 🇦🇷💪 #ChallengerLaPazBoliviaQualification\n\n(2/2) 🧵"
+        ]
+      },
+      "12185254": {
+        "event_key": "12185254",
+        "timestamp": "2026-12-07 23:28:37",
+        "torneo": "Rio De Janeiro (Brazil) - Qualification",
+        "ronda": "Rio de Janeiro - Final",
+        "jugadores": "V. H. Remondy Pagotto vs J. Cundom",
+        "resultado": "1 - 2",
+        "estado": "Finished",
+        "tweets": [
+          "¡ENORME VICTORIA! 👏🇦🇷\n\nJ. Cundom derrotó a V. H. Remondy Pagotto 🇧🇷 por 5-7, 6-4 y 6-3 en Final.\n\nTerrible partido 💪🇦🇷 #ChallengerRioDeJaneiroBrazilQualification"
         ]
       }
     }
