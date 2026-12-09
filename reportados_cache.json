@@ -1,6 +1,6 @@
 {
   "_version": 2,
-  "ultima_actualizacion": "2026-12-09 05:13:58",
+  "ultima_actualizacion": "2026-12-09 11:25:46",
   "dias": {
     "2026-12-02": {
       "12184010": {
@@ -1227,6 +1227,18 @@
         "estado": "Finished",
         "tweets": [
           "DESPEDIDA DE W35 SINGAPORE (SINGAPORE) 🇦🇷\n\nM. S. Krywoj no pudo ante J. Lu 🇨🇳 por 6-1 y 6-1 en 16avos de final.\n\nNo se pudo dar hoy 🇦🇷 #ITFSingaporeSingapore"
+        ]
+      },
+      "12185632": {
+        "event_key": "12185632",
+        "timestamp": "2026-12-09 11:25:46",
+        "torneo": "M15 Monastir 43",
+        "ronda": "M15 Monastir 43 - 1/16-finals",
+        "jugadores": "D. Domingos vs F. Grasso",
+        "resultado": "2 - 0",
+        "estado": "Finished",
+        "tweets": [
+          "TROPIEZO EN M15 MONASTIR 43 🇦🇷\n\nF. Grasso perdió ante D. Domingos por 6-2 y 6-2 en 16avos de final.\n\nNo se pudo dar hoy 🇦🇷 #ITFMonastir43"
         ]
       }
     }
