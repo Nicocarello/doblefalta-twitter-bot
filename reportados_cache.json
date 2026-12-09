@@ -1,6 +1,6 @@
 {
   "_version": 2,
-  "ultima_actualizacion": "2026-12-08 20:14:10",
+  "ultima_actualizacion": "2026-12-09 05:13:58",
   "dias": {
     "2026-12-02": {
       "12184010": {
@@ -1213,6 +1213,20 @@
         "tweets": [
           "🇦🇷 Resultados de hoy en el Challenger Rio De Janeiro (Brazil) - Qualification:\n\n✅ N. Kicker derrotó a C. E. Lino 🇧🇷 por 7-5, 6-1 en 16avos.\n\n(1/2) 🧵",
           "Sigue la lista: 👇\n\n❌ T. Martinez cayó ante L. Gagliardo 🇮🇹 por 6-3, 6-3 en 16avos.\n\nCon una de cal y una de arena, así cerramos la jornada. 🇦🇷 #ChallengerRioDeJaneiroBrazilQualification\n\n(2/2) 🧵"
+        ]
+      }
+    },
+    "2026-12-09": {
+      "12185219": {
+        "event_key": "12185219",
+        "timestamp": "2026-12-09 05:13:58",
+        "torneo": "W35 Singapore (Singapore)",
+        "ronda": "W35 Singapore - 1/16-finals",
+        "jugadores": "J. Lu vs M. S. Krywoj",
+        "resultado": "2 - 0",
+        "estado": "Finished",
+        "tweets": [
+          "DESPEDIDA DE W35 SINGAPORE (SINGAPORE) 🇦🇷\n\nM. S. Krywoj no pudo ante J. Lu 🇨🇳 por 6-1 y 6-1 en 16avos de final.\n\nNo se pudo dar hoy 🇦🇷 #ITFSingaporeSingapore"
         ]
       }
     }
