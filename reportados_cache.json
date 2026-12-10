@@ -1,6 +1,6 @@
 {
   "_version": 2,
-  "ultima_actualizacion": "2026-12-09 11:25:46",
+  "ultima_actualizacion": "2026-12-09 21:41:39",
   "dias": {
     "2026-12-02": {
       "12184010": {
@@ -1239,6 +1239,334 @@
         "estado": "Finished",
         "tweets": [
           "TROPIEZO EN M15 MONASTIR 43 🇦🇷\n\nF. Grasso perdió ante D. Domingos por 6-2 y 6-2 en 16avos de final.\n\nNo se pudo dar hoy 🇦🇷 #ITFMonastir43"
+        ]
+      },
+      "12185449": {
+        "event_key": "12185449",
+        "timestamp": "2026-12-09 21:41:36",
+        "torneo": "M25 Punta Cana 2 (Dominican Republic)",
+        "ronda": "M25 Punta Cana 2 - 1/16-finals",
+        "jugadores": "J. Bianchi vs A. Nagel",
+        "resultado": "0 - 2",
+        "estado": "Finished",
+        "tweets": [
+          "🇦🇷 Así le fue a los argentinos hoy en el ITF M25 Punta Cana 2 (Dominican Republic):\n\n❌ J. Bianchi no pudo ante A. Nagel 🇫🇷 por 6-2, 6-4 en 16avos.\n\n(1/2) 🧵",
+          "Sigue la lista: 👇\n\n✅ J. B. Torres le ganó a P. Bertran por 6-2, 6-0 en 16avos.\n\nJornada intensa para la legión. Mañana continúa la acción. 🇦🇷 #ITFPuntaCana2DominicanRepublic\n\n(2/2) 🧵"
+        ]
+      },
+      "12185454": {
+        "event_key": "12185454",
+        "timestamp": "2026-12-09 21:41:36",
+        "torneo": "M25 Punta Cana 2 (Dominican Republic)",
+        "ronda": "M25 Punta Cana 2 - 1/16-finals",
+        "jugadores": "J. B. Torres vs P. Bertran",
+        "resultado": "2 - 0",
+        "estado": "Finished",
+        "tweets": [
+          "🇦🇷 Así le fue a los argentinos hoy en el ITF M25 Punta Cana 2 (Dominican Republic):\n\n❌ J. Bianchi no pudo ante A. Nagel 🇫🇷 por 6-2, 6-4 en 16avos.\n\n(1/2) 🧵",
+          "Sigue la lista: 👇\n\n✅ J. B. Torres le ganó a P. Bertran por 6-2, 6-0 en 16avos.\n\nJornada intensa para la legión. Mañana continúa la acción. 🇦🇷 #ITFPuntaCana2DominicanRepublic\n\n(2/2) 🧵"
+        ]
+      },
+      "12185480": {
+        "event_key": "12185480",
+        "timestamp": "2026-12-09 21:41:36",
+        "torneo": "W50 Punta Cana 2 (Dominican Republic)",
+        "ronda": "W50 Punta Cana 2 - 1/8-finals",
+        "jugadores": "Egorova/ Strakhova vs Gatica/ Pereira",
+        "resultado": "1 - 0",
+        "estado": "Retired",
+        "tweets": [
+          "¡TRIUNFO Y PASE DE RONDA! 🇦🇷\n\nGatica/ Pereira avanzó en Octavos tras el retiro de Egorova/ Strakhova  (2-6 y 2-2).\n\n¡Sigue firme en W50 Punta Cana 2 (Dominican Republic)! Con todo a la próxima ronda. 👏 #ITFPuntaCana2DominicanRepublic"
+        ]
+      },
+      "12185552": {
+        "event_key": "12185552",
+        "timestamp": "2026-12-09 21:41:36",
+        "torneo": "Rio De Janeiro (Brazil) - Qualification",
+        "ronda": "Rio de Janeiro - 1/8-finals",
+        "jugadores": "W. Leite vs G. Villanueva",
+        "resultado": "1 - 2",
+        "estado": "Finished",
+        "tweets": [
+          "🇦🇷 Así le fue a los argentinos hoy en el Challenger Rio De Janeiro (Brazil) - Qualification:\n\n✅ Gonza Villanueva derrotó a W. Leite 🇧🇷 por 6-0, 6-7(6), 6-3 en Octavos.\n✅ Santi Rodríguez Taverna venció a F. Aguilar Cardozo 🇺🇾 por 6-4, 4-6, 6-2 en Octavos.\n\n(1/2) 🧵",
+          "Sigue la lista: 👇\n\n✅ L. J. Rodriguez derrotó a E. Ribeiro 🇧🇷 por 6-4, 6-2 en Octavos.\n\nGran día para los nuestros. ¡Vamos por más! 👏 #ChallengerRioDeJaneiroBrazilQualification\n\n(2/2) 🧵"
+        ]
+      },
+      "12185575": {
+        "event_key": "12185575",
+        "timestamp": "2026-12-09 21:41:36",
+        "torneo": "Rio De Janeiro (Brazil) - Qualification",
+        "ronda": "Rio de Janeiro - 1/8-finals",
+        "jugadores": "F. Aguilar Cardozo vs S. Rodriguez Taverna",
+        "resultado": "1 - 2",
+        "estado": "Finished",
+        "tweets": [
+          "🇦🇷 Así le fue a los argentinos hoy en el Challenger Rio De Janeiro (Brazil) - Qualification:\n\n✅ Gonza Villanueva derrotó a W. Leite 🇧🇷 por 6-0, 6-7(6), 6-3 en Octavos.\n✅ Santi Rodríguez Taverna venció a F. Aguilar Cardozo 🇺🇾 por 6-4, 4-6, 6-2 en Octavos.\n\n(1/2) 🧵",
+          "Sigue la lista: 👇\n\n✅ L. J. Rodriguez derrotó a E. Ribeiro 🇧🇷 por 6-4, 6-2 en Octavos.\n\nGran día para los nuestros. ¡Vamos por más! 👏 #ChallengerRioDeJaneiroBrazilQualification\n\n(2/2) 🧵"
+        ]
+      },
+      "12185576": {
+        "event_key": "12185576",
+        "timestamp": "2026-12-09 21:41:36",
+        "torneo": "Rio De Janeiro (Brazil) - Qualification",
+        "ronda": "Rio de Janeiro - 1/8-finals",
+        "jugadores": "L. J. Rodriguez vs E. Ribeiro",
+        "resultado": "2 - 0",
+        "estado": "Finished",
+        "tweets": [
+          "🇦🇷 Así le fue a los argentinos hoy en el Challenger Rio De Janeiro (Brazil) - Qualification:\n\n✅ Gonza Villanueva derrotó a W. Leite 🇧🇷 por 6-0, 6-7(6), 6-3 en Octavos.\n✅ Santi Rodríguez Taverna venció a F. Aguilar Cardozo 🇺🇾 por 6-4, 4-6, 6-2 en Octavos.\n\n(1/2) 🧵",
+          "Sigue la lista: 👇\n\n✅ L. J. Rodriguez derrotó a E. Ribeiro 🇧🇷 por 6-4, 6-2 en Octavos.\n\nGran día para los nuestros. ¡Vamos por más! 👏 #ChallengerRioDeJaneiroBrazilQualification\n\n(2/2) 🧵"
+        ]
+      },
+      "12185628": {
+        "event_key": "12185628",
+        "timestamp": "2026-12-09 21:41:37",
+        "torneo": "La Paz (Bolivia) - Qualification",
+        "ronda": "La Paz - 1/8-finals",
+        "jugadores": "J. P. Ficovich vs V. Bini",
+        "resultado": "2 - 0",
+        "estado": "Finished",
+        "tweets": [
+          "SIII JUAN PABLO FICOVICH!!! 🇦🇷\n\nJuan Pablo Ficovich se impuso ante V. Bini 🇧🇷 por 6-2 y 6-0 en 8vos.\n\nTerrible partido 💪🇦🇷 #ChallengerLaPazBoliviaQualification"
+        ]
+      },
+      "12185651": {
+        "event_key": "12185651",
+        "timestamp": "2026-12-09 21:41:37",
+        "torneo": "W15 Mogi das Cruzes",
+        "ronda": "W15 Mogi das Cruzes - 1/16-finals",
+        "jugadores": "A. V. Gobbi Monllau vs A. Candiotto",
+        "resultado": "0 - 2",
+        "estado": "Finished",
+        "tweets": [
+          "🇦🇷 Balance del día en el ITF W15 Mogi das Cruzes:\n\n❌ A. V. Gobbi Monllau no pudo ante A. Candiotto 🇧🇷 por 6-4, 6-4 en 16avos.\n✅ S. A. Larraya Guidi venció a A. Reichel 🇧🇷 por 3-6, 6-1, 6-1 en 16avos.\n\nCon una de cal y una de arena, así cerramos la jornada. 🇦🇷 #ITFMogidasCruzes"
+        ]
+      },
+      "12185653": {
+        "event_key": "12185653",
+        "timestamp": "2026-12-09 21:41:37",
+        "torneo": "W15 Mogi das Cruzes",
+        "ronda": "W15 Mogi das Cruzes - 1/16-finals",
+        "jugadores": "S. A. Larraya Guidi vs A. Reichel",
+        "resultado": "2 - 1",
+        "estado": "Finished",
+        "tweets": [
+          "🇦🇷 Balance del día en el ITF W15 Mogi das Cruzes:\n\n❌ A. V. Gobbi Monllau no pudo ante A. Candiotto 🇧🇷 por 6-4, 6-4 en 16avos.\n✅ S. A. Larraya Guidi venció a A. Reichel 🇧🇷 por 3-6, 6-1, 6-1 en 16avos.\n\nCon una de cal y una de arena, así cerramos la jornada. 🇦🇷 #ITFMogidasCruzes"
+        ]
+      },
+      "12185699": {
+        "event_key": "12185699",
+        "timestamp": "2026-12-09 21:41:37",
+        "torneo": "M15 Lima 2",
+        "ronda": "M15 Lima 2 - 1/16-finals",
+        "jugadores": "V. J. Benitez vs E. Kohlmann",
+        "resultado": "0 - 2",
+        "estado": "Finished",
+        "tweets": [
+          "🇦🇷 Así le fue a los argentinos hoy en el ITF M15 Lima 2:\n\n❌ V. J. Benitez cayó ante E. Kohlmann 🇧🇷 por 6-4, 7-6(7) en 16avos.\n✅ G. Zeitune le ganó a K. Kapasi 🇺🇸 por 6-3, 6-3 en 16avos.\n✅ A. Medus superó a D. Bobo 🇺🇸 por 6-3, 4-6, 7-5 en 16avos.\n\n(1/2) 🧵",
+          "Sigue la lista: 👇\n\n✅ S. Pesino superó a J. RODRIGUEZ 🇺🇾 por 6-2, 6-1 en 16avos.\n✅ M. Carballo venció a A. de Camargo Silva 🇧🇷 por 7-5, 6-2 en 16avos.\n\nBalance del día en la cancha. ¡A seguir metiendo! 🇦🇷💪 #ITFLima2\n\n(2/2) 🧵"
+        ]
+      },
+      "12185704": {
+        "event_key": "12185704",
+        "timestamp": "2026-12-09 21:41:37",
+        "torneo": "M15 Lima 2",
+        "ronda": "M15 Lima 2 - 1/16-finals",
+        "jugadores": "K. Kapasi vs G. Zeitune",
+        "resultado": "0 - 2",
+        "estado": "Finished",
+        "tweets": [
+          "🇦🇷 Así le fue a los argentinos hoy en el ITF M15 Lima 2:\n\n❌ V. J. Benitez cayó ante E. Kohlmann 🇧🇷 por 6-4, 7-6(7) en 16avos.\n✅ G. Zeitune le ganó a K. Kapasi 🇺🇸 por 6-3, 6-3 en 16avos.\n✅ A. Medus superó a D. Bobo 🇺🇸 por 6-3, 4-6, 7-5 en 16avos.\n\n(1/2) 🧵",
+          "Sigue la lista: 👇\n\n✅ S. Pesino superó a J. RODRIGUEZ 🇺🇾 por 6-2, 6-1 en 16avos.\n✅ M. Carballo venció a A. de Camargo Silva 🇧🇷 por 7-5, 6-2 en 16avos.\n\nBalance del día en la cancha. ¡A seguir metiendo! 🇦🇷💪 #ITFLima2\n\n(2/2) 🧵"
+        ]
+      },
+      "12185705": {
+        "event_key": "12185705",
+        "timestamp": "2026-12-09 21:41:37",
+        "torneo": "M15 Lima 2",
+        "ronda": "M15 Lima 2 - 1/16-finals",
+        "jugadores": "A. Medus vs D. Bobo",
+        "resultado": "2 - 1",
+        "estado": "Finished",
+        "tweets": [
+          "🇦🇷 Así le fue a los argentinos hoy en el ITF M15 Lima 2:\n\n❌ V. J. Benitez cayó ante E. Kohlmann 🇧🇷 por 6-4, 7-6(7) en 16avos.\n✅ G. Zeitune le ganó a K. Kapasi 🇺🇸 por 6-3, 6-3 en 16avos.\n✅ A. Medus superó a D. Bobo 🇺🇸 por 6-3, 4-6, 7-5 en 16avos.\n\n(1/2) 🧵",
+          "Sigue la lista: 👇\n\n✅ S. Pesino superó a J. RODRIGUEZ 🇺🇾 por 6-2, 6-1 en 16avos.\n✅ M. Carballo venció a A. de Camargo Silva 🇧🇷 por 7-5, 6-2 en 16avos.\n\nBalance del día en la cancha. ¡A seguir metiendo! 🇦🇷💪 #ITFLima2\n\n(2/2) 🧵"
+        ]
+      },
+      "12185706": {
+        "event_key": "12185706",
+        "timestamp": "2026-12-09 21:41:37",
+        "torneo": "M15 Lima 2",
+        "ronda": "M15 Lima 2 - 1/16-finals",
+        "jugadores": "J. RODRIGUEZ vs S. Pesino",
+        "resultado": "0 - 2",
+        "estado": "Finished",
+        "tweets": [
+          "🇦🇷 Así le fue a los argentinos hoy en el ITF M15 Lima 2:\n\n❌ V. J. Benitez cayó ante E. Kohlmann 🇧🇷 por 6-4, 7-6(7) en 16avos.\n✅ G. Zeitune le ganó a K. Kapasi 🇺🇸 por 6-3, 6-3 en 16avos.\n✅ A. Medus superó a D. Bobo 🇺🇸 por 6-3, 4-6, 7-5 en 16avos.\n\n(1/2) 🧵",
+          "Sigue la lista: 👇\n\n✅ S. Pesino superó a J. RODRIGUEZ 🇺🇾 por 6-2, 6-1 en 16avos.\n✅ M. Carballo venció a A. de Camargo Silva 🇧🇷 por 7-5, 6-2 en 16avos.\n\nBalance del día en la cancha. ¡A seguir metiendo! 🇦🇷💪 #ITFLima2\n\n(2/2) 🧵"
+        ]
+      },
+      "12185708": {
+        "event_key": "12185708",
+        "timestamp": "2026-12-09 21:41:37",
+        "torneo": "M15 Lima 2",
+        "ronda": "M15 Lima 2 - 1/16-finals",
+        "jugadores": "A. de Camargo Silva vs M. Carballo",
+        "resultado": "0 - 2",
+        "estado": "Finished",
+        "tweets": [
+          "🇦🇷 Así le fue a los argentinos hoy en el ITF M15 Lima 2:\n\n❌ V. J. Benitez cayó ante E. Kohlmann 🇧🇷 por 6-4, 7-6(7) en 16avos.\n✅ G. Zeitune le ganó a K. Kapasi 🇺🇸 por 6-3, 6-3 en 16avos.\n✅ A. Medus superó a D. Bobo 🇺🇸 por 6-3, 4-6, 7-5 en 16avos.\n\n(1/2) 🧵",
+          "Sigue la lista: 👇\n\n✅ S. Pesino superó a J. RODRIGUEZ 🇺🇾 por 6-2, 6-1 en 16avos.\n✅ M. Carballo venció a A. de Camargo Silva 🇧🇷 por 7-5, 6-2 en 16avos.\n\nBalance del día en la cancha. ¡A seguir metiendo! 🇦🇷💪 #ITFLima2\n\n(2/2) 🧵"
+        ]
+      },
+      "12185709": {
+        "event_key": "12185709",
+        "timestamp": "2026-12-09 21:41:38",
+        "torneo": "M15 Santiago",
+        "ronda": "M15 Santiago - 1/16-finals",
+        "jugadores": "M. Erices vs L. Correa Beguerie",
+        "resultado": "0 - 2",
+        "estado": "Finished",
+        "tweets": [
+          "🇦🇷 Así le fue a los argentinos hoy en el ITF M15 Santiago:\n\n✅ L. Correa Beguerie le ganó a M. Erices 🇨🇱 por 6-3, 6-2 en 16avos.\n✅ S. Giamichelle superó a B. Torrealba 🇨🇱 por 6-1, 4-6, 6-3 en 16avos.\n\n(1/3) 🧵",
+          "Sigue la lista: 👇\n\n✅ R. Valente superó a J. Leon Macchiavello 🇨🇱 por 6-4, 6-2 en 16avos.\n🇦🇷 DERBI: V. Guadagno avanzó tras retiro de E. Monferrer (6-2, 4-1) en 16avos.\n❌ J. Benoit perdió ante R. Alujas 🇲🇽 por 6-2, 6-7(5), 6-2 en 16avos.\n\n(2/3) 🧵",
+          "Sigue la lista: 👇\n\n✅ Valentin Garay venció a D. A. Macias Elizalde 🇪🇨 por 6-4, 6-2 en 16avos.\n❌ T. Grandinetti perdió ante M. St. Hilaire 🇨🇦 por 6-1, 6-3 en 16avos.\n\nCon una de cal y una de arena, así cerramos la jornada. 🇦🇷 #ITFSantiago\n\n(3/3) 🧵"
+        ]
+      },
+      "12185710": {
+        "event_key": "12185710",
+        "timestamp": "2026-12-09 21:41:38",
+        "torneo": "M15 Santiago",
+        "ronda": "M15 Santiago - 1/16-finals",
+        "jugadores": "S. Giamichelle vs B. Torrealba",
+        "resultado": "2 - 1",
+        "estado": "Finished",
+        "tweets": [
+          "🇦🇷 Así le fue a los argentinos hoy en el ITF M15 Santiago:\n\n✅ L. Correa Beguerie le ganó a M. Erices 🇨🇱 por 6-3, 6-2 en 16avos.\n✅ S. Giamichelle superó a B. Torrealba 🇨🇱 por 6-1, 4-6, 6-3 en 16avos.\n\n(1/3) 🧵",
+          "Sigue la lista: 👇\n\n✅ R. Valente superó a J. Leon Macchiavello 🇨🇱 por 6-4, 6-2 en 16avos.\n🇦🇷 DERBI: V. Guadagno avanzó tras retiro de E. Monferrer (6-2, 4-1) en 16avos.\n❌ J. Benoit perdió ante R. Alujas 🇲🇽 por 6-2, 6-7(5), 6-2 en 16avos.\n\n(2/3) 🧵",
+          "Sigue la lista: 👇\n\n✅ Valentin Garay venció a D. A. Macias Elizalde 🇪🇨 por 6-4, 6-2 en 16avos.\n❌ T. Grandinetti perdió ante M. St. Hilaire 🇨🇦 por 6-1, 6-3 en 16avos.\n\nCon una de cal y una de arena, así cerramos la jornada. 🇦🇷 #ITFSantiago\n\n(3/3) 🧵"
+        ]
+      },
+      "12185711": {
+        "event_key": "12185711",
+        "timestamp": "2026-12-09 21:41:38",
+        "torneo": "M15 Santiago",
+        "ronda": "M15 Santiago - 1/16-finals",
+        "jugadores": "J. Leon Macchiavello vs R. Valente",
+        "resultado": "0 - 2",
+        "estado": "Finished",
+        "tweets": [
+          "🇦🇷 Así le fue a los argentinos hoy en el ITF M15 Santiago:\n\n✅ L. Correa Beguerie le ganó a M. Erices 🇨🇱 por 6-3, 6-2 en 16avos.\n✅ S. Giamichelle superó a B. Torrealba 🇨🇱 por 6-1, 4-6, 6-3 en 16avos.\n\n(1/3) 🧵",
+          "Sigue la lista: 👇\n\n✅ R. Valente superó a J. Leon Macchiavello 🇨🇱 por 6-4, 6-2 en 16avos.\n🇦🇷 DERBI: V. Guadagno avanzó tras retiro de E. Monferrer (6-2, 4-1) en 16avos.\n❌ J. Benoit perdió ante R. Alujas 🇲🇽 por 6-2, 6-7(5), 6-2 en 16avos.\n\n(2/3) 🧵",
+          "Sigue la lista: 👇\n\n✅ Valentin Garay venció a D. A. Macias Elizalde 🇪🇨 por 6-4, 6-2 en 16avos.\n❌ T. Grandinetti perdió ante M. St. Hilaire 🇨🇦 por 6-1, 6-3 en 16avos.\n\nCon una de cal y una de arena, así cerramos la jornada. 🇦🇷 #ITFSantiago\n\n(3/3) 🧵"
+        ]
+      },
+      "12185713": {
+        "event_key": "12185713",
+        "timestamp": "2026-12-09 21:41:38",
+        "torneo": "M15 Santiago",
+        "ronda": "M15 Santiago - 1/16-finals",
+        "jugadores": "E. Monferrer vs V. Guadagno",
+        "resultado": "0 - 1",
+        "estado": "Retired",
+        "tweets": [
+          "🇦🇷 Así le fue a los argentinos hoy en el ITF M15 Santiago:\n\n✅ L. Correa Beguerie le ganó a M. Erices 🇨🇱 por 6-3, 6-2 en 16avos.\n✅ S. Giamichelle superó a B. Torrealba 🇨🇱 por 6-1, 4-6, 6-3 en 16avos.\n\n(1/3) 🧵",
+          "Sigue la lista: 👇\n\n✅ R. Valente superó a J. Leon Macchiavello 🇨🇱 por 6-4, 6-2 en 16avos.\n🇦🇷 DERBI: V. Guadagno avanzó tras retiro de E. Monferrer (6-2, 4-1) en 16avos.\n❌ J. Benoit perdió ante R. Alujas 🇲🇽 por 6-2, 6-7(5), 6-2 en 16avos.\n\n(2/3) 🧵",
+          "Sigue la lista: 👇\n\n✅ Valentin Garay venció a D. A. Macias Elizalde 🇪🇨 por 6-4, 6-2 en 16avos.\n❌ T. Grandinetti perdió ante M. St. Hilaire 🇨🇦 por 6-1, 6-3 en 16avos.\n\nCon una de cal y una de arena, así cerramos la jornada. 🇦🇷 #ITFSantiago\n\n(3/3) 🧵"
+        ]
+      },
+      "12185714": {
+        "event_key": "12185714",
+        "timestamp": "2026-12-09 21:41:38",
+        "torneo": "M15 Santiago",
+        "ronda": "M15 Santiago - 1/16-finals",
+        "jugadores": "J. Benoit vs R. Alujas",
+        "resultado": "1 - 2",
+        "estado": "Finished",
+        "tweets": [
+          "🇦🇷 Así le fue a los argentinos hoy en el ITF M15 Santiago:\n\n✅ L. Correa Beguerie le ganó a M. Erices 🇨🇱 por 6-3, 6-2 en 16avos.\n✅ S. Giamichelle superó a B. Torrealba 🇨🇱 por 6-1, 4-6, 6-3 en 16avos.\n\n(1/3) 🧵",
+          "Sigue la lista: 👇\n\n✅ R. Valente superó a J. Leon Macchiavello 🇨🇱 por 6-4, 6-2 en 16avos.\n🇦🇷 DERBI: V. Guadagno avanzó tras retiro de E. Monferrer (6-2, 4-1) en 16avos.\n❌ J. Benoit perdió ante R. Alujas 🇲🇽 por 6-2, 6-7(5), 6-2 en 16avos.\n\n(2/3) 🧵",
+          "Sigue la lista: 👇\n\n✅ Valentin Garay venció a D. A. Macias Elizalde 🇪🇨 por 6-4, 6-2 en 16avos.\n❌ T. Grandinetti perdió ante M. St. Hilaire 🇨🇦 por 6-1, 6-3 en 16avos.\n\nCon una de cal y una de arena, así cerramos la jornada. 🇦🇷 #ITFSantiago\n\n(3/3) 🧵"
+        ]
+      },
+      "12185715": {
+        "event_key": "12185715",
+        "timestamp": "2026-12-09 21:41:38",
+        "torneo": "M15 Santiago",
+        "ronda": "M15 Santiago - 1/16-finals",
+        "jugadores": "D. A. Macias Elizalde vs V. Garay",
+        "resultado": "0 - 2",
+        "estado": "Finished",
+        "tweets": [
+          "🇦🇷 Así le fue a los argentinos hoy en el ITF M15 Santiago:\n\n✅ L. Correa Beguerie le ganó a M. Erices 🇨🇱 por 6-3, 6-2 en 16avos.\n✅ S. Giamichelle superó a B. Torrealba 🇨🇱 por 6-1, 4-6, 6-3 en 16avos.\n\n(1/3) 🧵",
+          "Sigue la lista: 👇\n\n✅ R. Valente superó a J. Leon Macchiavello 🇨🇱 por 6-4, 6-2 en 16avos.\n🇦🇷 DERBI: V. Guadagno avanzó tras retiro de E. Monferrer (6-2, 4-1) en 16avos.\n❌ J. Benoit perdió ante R. Alujas 🇲🇽 por 6-2, 6-7(5), 6-2 en 16avos.\n\n(2/3) 🧵",
+          "Sigue la lista: 👇\n\n✅ Valentin Garay venció a D. A. Macias Elizalde 🇪🇨 por 6-4, 6-2 en 16avos.\n❌ T. Grandinetti perdió ante M. St. Hilaire 🇨🇦 por 6-1, 6-3 en 16avos.\n\nCon una de cal y una de arena, así cerramos la jornada. 🇦🇷 #ITFSantiago\n\n(3/3) 🧵"
+        ]
+      },
+      "12185716": {
+        "event_key": "12185716",
+        "timestamp": "2026-12-09 21:41:38",
+        "torneo": "M15 Santiago",
+        "ronda": "M15 Santiago - 1/16-finals",
+        "jugadores": "M. St. Hilaire vs T. Grandinetti",
+        "resultado": "2 - 0",
+        "estado": "Finished",
+        "tweets": [
+          "🇦🇷 Así le fue a los argentinos hoy en el ITF M15 Santiago:\n\n✅ L. Correa Beguerie le ganó a M. Erices 🇨🇱 por 6-3, 6-2 en 16avos.\n✅ S. Giamichelle superó a B. Torrealba 🇨🇱 por 6-1, 4-6, 6-3 en 16avos.\n\n(1/3) 🧵",
+          "Sigue la lista: 👇\n\n✅ R. Valente superó a J. Leon Macchiavello 🇨🇱 por 6-4, 6-2 en 16avos.\n🇦🇷 DERBI: V. Guadagno avanzó tras retiro de E. Monferrer (6-2, 4-1) en 16avos.\n❌ J. Benoit perdió ante R. Alujas 🇲🇽 por 6-2, 6-7(5), 6-2 en 16avos.\n\n(2/3) 🧵",
+          "Sigue la lista: 👇\n\n✅ Valentin Garay venció a D. A. Macias Elizalde 🇪🇨 por 6-4, 6-2 en 16avos.\n❌ T. Grandinetti perdió ante M. St. Hilaire 🇨🇦 por 6-1, 6-3 en 16avos.\n\nCon una de cal y una de arena, así cerramos la jornada. 🇦🇷 #ITFSantiago\n\n(3/3) 🧵"
+        ]
+      },
+      "12185719": {
+        "event_key": "12185719",
+        "timestamp": "2026-12-09 21:41:39",
+        "torneo": "W15 Lima 2",
+        "ronda": "W15 Lima 2 - 1/16-finals",
+        "jugadores": "S. Fajardo vs A. Portoman",
+        "resultado": "2 - 0",
+        "estado": "Finished",
+        "tweets": [
+          "🇦🇷 Balance del día en el ITF W15 Lima 2:\n\n❌ A. Portoman no pudo ante S. Fajardo 🇵🇪 por 6-2, 6-3 en 16avos.\n✅ L. Moyano venció a M. J. Hernandez 🇪🇸 por 6-0, 6-2 en 16avos.\n❌ T. Sfilio perdió ante A. Catanzarite 🇺🇸 por 6-3, 6-0 en 16avos.\n\n(1/2) 🧵",
+          "Sigue la lista: 👇\n\n❌ M. Madrid Rocca no pudo ante A. Gabriel 🇨🇭 por 2-6, 7-5, 7-6(7) en 16avos.\n\nJornada intensa para la legión. Mañana continúa la acción. 🇦🇷 #ITFLima2\n\n(2/2) 🧵"
+        ]
+      },
+      "12185720": {
+        "event_key": "12185720",
+        "timestamp": "2026-12-09 21:41:39",
+        "torneo": "W15 Lima 2",
+        "ronda": "W15 Lima 2 - 1/16-finals",
+        "jugadores": "L. Moyano vs M. J. Hernandez",
+        "resultado": "2 - 0",
+        "estado": "Finished",
+        "tweets": [
+          "🇦🇷 Balance del día en el ITF W15 Lima 2:\n\n❌ A. Portoman no pudo ante S. Fajardo 🇵🇪 por 6-2, 6-3 en 16avos.\n✅ L. Moyano venció a M. J. Hernandez 🇪🇸 por 6-0, 6-2 en 16avos.\n❌ T. Sfilio perdió ante A. Catanzarite 🇺🇸 por 6-3, 6-0 en 16avos.\n\n(1/2) 🧵",
+          "Sigue la lista: 👇\n\n❌ M. Madrid Rocca no pudo ante A. Gabriel 🇨🇭 por 2-6, 7-5, 7-6(7) en 16avos.\n\nJornada intensa para la legión. Mañana continúa la acción. 🇦🇷 #ITFLima2\n\n(2/2) 🧵"
+        ]
+      },
+      "12185721": {
+        "event_key": "12185721",
+        "timestamp": "2026-12-09 21:41:39",
+        "torneo": "W15 Lima 2",
+        "ronda": "W15 Lima 2 - 1/16-finals",
+        "jugadores": "A. Catanzarite vs T. Sfilio",
+        "resultado": "2 - 0",
+        "estado": "Finished",
+        "tweets": [
+          "🇦🇷 Balance del día en el ITF W15 Lima 2:\n\n❌ A. Portoman no pudo ante S. Fajardo 🇵🇪 por 6-2, 6-3 en 16avos.\n✅ L. Moyano venció a M. J. Hernandez 🇪🇸 por 6-0, 6-2 en 16avos.\n❌ T. Sfilio perdió ante A. Catanzarite 🇺🇸 por 6-3, 6-0 en 16avos.\n\n(1/2) 🧵",
+          "Sigue la lista: 👇\n\n❌ M. Madrid Rocca no pudo ante A. Gabriel 🇨🇭 por 2-6, 7-5, 7-6(7) en 16avos.\n\nJornada intensa para la legión. Mañana continúa la acción. 🇦🇷 #ITFLima2\n\n(2/2) 🧵"
+        ]
+      },
+      "12185722": {
+        "event_key": "12185722",
+        "timestamp": "2026-12-09 21:41:39",
+        "torneo": "W15 Lima 2",
+        "ronda": "W15 Lima 2 - 1/16-finals",
+        "jugadores": "A. Gabriel vs M. Madrid Rocca",
+        "resultado": "2 - 1",
+        "estado": "Finished",
+        "tweets": [
+          "🇦🇷 Balance del día en el ITF W15 Lima 2:\n\n❌ A. Portoman no pudo ante S. Fajardo 🇵🇪 por 6-2, 6-3 en 16avos.\n✅ L. Moyano venció a M. J. Hernandez 🇪🇸 por 6-0, 6-2 en 16avos.\n❌ T. Sfilio perdió ante A. Catanzarite 🇺🇸 por 6-3, 6-0 en 16avos.\n\n(1/2) 🧵",
+          "Sigue la lista: 👇\n\n❌ M. Madrid Rocca no pudo ante A. Gabriel 🇨🇭 por 2-6, 7-5, 7-6(7) en 16avos.\n\nJornada intensa para la legión. Mañana continúa la acción. 🇦🇷 #ITFLima2\n\n(2/2) 🧵"
         ]
       }
     }
