@@ -1,6 +1,6 @@
 {
   "_version": 2,
-  "ultima_actualizacion": "2026-12-09 21:41:39",
+  "ultima_actualizacion": "2026-12-10 13:31:00",
   "dias": {
     "2026-12-02": {
       "12184010": {
@@ -1567,6 +1567,96 @@
         "tweets": [
           "🇦🇷 Balance del día en el ITF W15 Lima 2:\n\n❌ A. Portoman no pudo ante S. Fajardo 🇵🇪 por 6-2, 6-3 en 16avos.\n✅ L. Moyano venció a M. J. Hernandez 🇪🇸 por 6-0, 6-2 en 16avos.\n❌ T. Sfilio perdió ante A. Catanzarite 🇺🇸 por 6-3, 6-0 en 16avos.\n\n(1/2) 🧵",
           "Sigue la lista: 👇\n\n❌ M. Madrid Rocca no pudo ante A. Gabriel 🇨🇭 por 2-6, 7-5, 7-6(7) en 16avos.\n\nJornada intensa para la legión. Mañana continúa la acción. 🇦🇷 #ITFLima2\n\n(2/2) 🧵"
+        ]
+      }
+    },
+    "2026-12-10": {
+      "12185934": {
+        "event_key": "12185934",
+        "timestamp": "2026-12-10 13:30:59",
+        "torneo": "M15 Santiago",
+        "ronda": "M15 Santiago - 1/8-finals",
+        "jugadores": "I. A. Becerra Otarola vs R. Valente",
+        "resultado": "0 - 2",
+        "estado": "Finished",
+        "tweets": [
+          "🇦🇷 Resultados de hoy en el ITF M15 Santiago:\n\n✅ R. Valente le ganó a I. A. Becerra Otarola 🇨🇱 por 7-6(7), 6-1 en Octavos.\n🇦🇷 DERBI: I. Dreycopp superó a S. Giamichelle por 6-1, 6-2 en Octavos.\n🇦🇷 DERBI: Valentin Garay superó a T. Re por 3-6, 7-5, 6-2 en Octavos.\n\n(1/2) 🧵",
+          "Sigue la lista: 👇\n\n❌ G. Branchetti no pudo ante L. Zapp 🇺🇸 por 3-6, 6-3, 6-2 en Octavos.\n\nBalance del día en la cancha. ¡A seguir metiendo! 🇦🇷💪 #ITFSantiago\n\n(2/2) 🧵"
+        ]
+      },
+      "12185935": {
+        "event_key": "12185935",
+        "timestamp": "2026-12-10 13:30:59",
+        "torneo": "M15 Santiago",
+        "ronda": "M15 Santiago - 1/8-finals",
+        "jugadores": "I. Dreycopp vs S. Giamichelle",
+        "resultado": "2 - 0",
+        "estado": "Finished",
+        "tweets": [
+          "🇦🇷 Resultados de hoy en el ITF M15 Santiago:\n\n✅ R. Valente le ganó a I. A. Becerra Otarola 🇨🇱 por 7-6(7), 6-1 en Octavos.\n🇦🇷 DERBI: I. Dreycopp superó a S. Giamichelle por 6-1, 6-2 en Octavos.\n🇦🇷 DERBI: Valentin Garay superó a T. Re por 3-6, 7-5, 6-2 en Octavos.\n\n(1/2) 🧵",
+          "Sigue la lista: 👇\n\n❌ G. Branchetti no pudo ante L. Zapp 🇺🇸 por 3-6, 6-3, 6-2 en Octavos.\n\nBalance del día en la cancha. ¡A seguir metiendo! 🇦🇷💪 #ITFSantiago\n\n(2/2) 🧵"
+        ]
+      },
+      "12185936": {
+        "event_key": "12185936",
+        "timestamp": "2026-12-10 13:30:59",
+        "torneo": "M15 Santiago",
+        "ronda": "M15 Santiago - 1/8-finals",
+        "jugadores": "T. Re vs V. Garay",
+        "resultado": "1 - 2",
+        "estado": "Finished",
+        "tweets": [
+          "🇦🇷 Resultados de hoy en el ITF M15 Santiago:\n\n✅ R. Valente le ganó a I. A. Becerra Otarola 🇨🇱 por 7-6(7), 6-1 en Octavos.\n🇦🇷 DERBI: I. Dreycopp superó a S. Giamichelle por 6-1, 6-2 en Octavos.\n🇦🇷 DERBI: Valentin Garay superó a T. Re por 3-6, 7-5, 6-2 en Octavos.\n\n(1/2) 🧵",
+          "Sigue la lista: 👇\n\n❌ G. Branchetti no pudo ante L. Zapp 🇺🇸 por 3-6, 6-3, 6-2 en Octavos.\n\nBalance del día en la cancha. ¡A seguir metiendo! 🇦🇷💪 #ITFSantiago\n\n(2/2) 🧵"
+        ]
+      },
+      "12185937": {
+        "event_key": "12185937",
+        "timestamp": "2026-12-10 13:30:59",
+        "torneo": "M15 Santiago",
+        "ronda": "M15 Santiago - 1/8-finals",
+        "jugadores": "L. Zapp vs G. Branchetti",
+        "resultado": "2 - 1",
+        "estado": "Finished",
+        "tweets": [
+          "🇦🇷 Resultados de hoy en el ITF M15 Santiago:\n\n✅ R. Valente le ganó a I. A. Becerra Otarola 🇨🇱 por 7-6(7), 6-1 en Octavos.\n🇦🇷 DERBI: I. Dreycopp superó a S. Giamichelle por 6-1, 6-2 en Octavos.\n🇦🇷 DERBI: Valentin Garay superó a T. Re por 3-6, 7-5, 6-2 en Octavos.\n\n(1/2) 🧵",
+          "Sigue la lista: 👇\n\n❌ G. Branchetti no pudo ante L. Zapp 🇺🇸 por 3-6, 6-3, 6-2 en Octavos.\n\nBalance del día en la cancha. ¡A seguir metiendo! 🇦🇷💪 #ITFSantiago\n\n(2/2) 🧵"
+        ]
+      },
+      "12185963": {
+        "event_key": "12185963",
+        "timestamp": "2026-12-10 13:31:00",
+        "torneo": "W15 Mogi das Cruzes",
+        "ronda": "W15 Mogi das Cruzes - 1/8-finals",
+        "jugadores": "S. A. Larraya Guidi vs A. Azambuja Werner",
+        "resultado": "2 - 0",
+        "estado": "Finished",
+        "tweets": [
+          "¡A CUARTOS, S. A. LARRAYA GUIDI! 🇦🇷🔥\n\nS. A. Larraya Guidi superó a A. Azambuja Werner por 6-2 y 6-0 en 8vos de final.\n\nSólido nivel para meterse en la siguiente instancia 🇦🇷 #ITFMogidasCruzes"
+        ]
+      },
+      "12185977": {
+        "event_key": "12185977",
+        "timestamp": "2026-12-10 13:31:00",
+        "torneo": "M15 Lima 2",
+        "ronda": "M15 Lima 2 - 1/8-finals",
+        "jugadores": "J. I. Gallego vs A. Rubini Garcia Belaunde",
+        "resultado": "0 - 2",
+        "estado": "Finished",
+        "tweets": [
+          "🇦🇷 Balance del día en el ITF M15 Lima 2:\n\n❌ J. I. Gallego perdió ante A. Rubini Garcia Belaunde 🇵🇪 por 6-1, 6-1 en Octavos.\n❌ A. Medus no pudo ante E. Kohlmann 🇧🇷 por 6-3, 6-2 en Octavos.\n\nDía difícil en los resultados, pero siempre bancando a los nuestros 🇦🇷 #ITFLima2"
+        ]
+      },
+      "12185978": {
+        "event_key": "12185978",
+        "timestamp": "2026-12-10 13:31:00",
+        "torneo": "M15 Lima 2",
+        "ronda": "M15 Lima 2 - 1/8-finals",
+        "jugadores": "A. Medus vs E. Kohlmann",
+        "resultado": "0 - 2",
+        "estado": "Finished",
+        "tweets": [
+          "🇦🇷 Balance del día en el ITF M15 Lima 2:\n\n❌ J. I. Gallego perdió ante A. Rubini Garcia Belaunde 🇵🇪 por 6-1, 6-1 en Octavos.\n❌ A. Medus no pudo ante E. Kohlmann 🇧🇷 por 6-3, 6-2 en Octavos.\n\nDía difícil en los resultados, pero siempre bancando a los nuestros 🇦🇷 #ITFLima2"
         ]
       }
     }
