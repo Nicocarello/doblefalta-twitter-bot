@@ -1,6 +1,6 @@
 {
   "_version": 2,
-  "ultima_actualizacion": "2026-12-11 01:02:10",
+  "ultima_actualizacion": "2026-12-11 14:45:46",
   "dias": {
     "2026-12-04": {
       "12184221": {
@@ -1299,6 +1299,46 @@
         "estado": "Finished",
         "tweets": [
           "🇦🇷 Balance del día en el ITF M15 Lima 2:\n\n❌ J. I. Gallego perdió ante A. Rubini Garcia Belaunde 🇵🇪 por 6-1, 6-1 en Octavos.\n❌ A. Medus no pudo ante E. Kohlmann 🇧🇷 por 6-3, 6-2 en Octavos.\n\nDía difícil en los resultados, pero siempre bancando a los nuestros 🇦🇷 #ITFLima2"
+        ]
+      }
+    },
+    "2026-12-11": {
+      "12185885": {
+        "event_key": "12185885",
+        "timestamp": "2026-12-11 14:45:45",
+        "torneo": "Rio De Janeiro (Brazil) - Qualification",
+        "ronda": "Rio de Janeiro - Quarter-finals",
+        "jugadores": "S. Rodriguez Taverna vs G. Villanueva",
+        "resultado": "1 - 2",
+        "estado": "Finished",
+        "tweets": [
+          "Resultados de Cuartos de final en el Challenger Rio De Janeiro (Brazil) - Qualification: 🇦🇷\n\n🇦🇷 DERBI: Gonza Villanueva le ganó a Santi Rodríguez Taverna por 6-4, 6-7(4), 6-4 en Cuartos.\n\n(1/2) 🧵",
+          "Sigue la lista: 👇\n\n✅ Federico Gómez derrotó a J. Barranco Cosano 🇪🇸 por 6-7(1), 6-4, 7-6(8) en Cuartos.\n\n¡Jornada perfecta para el tenis argentino! 🇦🇷🔥 #ChallengerRioDeJaneiroBrazilQualification\n\n(2/2) 🧵"
+        ]
+      },
+      "12186090": {
+        "event_key": "12186090",
+        "timestamp": "2026-12-11 14:45:45",
+        "torneo": "Rio De Janeiro (Brazil) - Qualification",
+        "ronda": "Rio de Janeiro - Quarter-finals",
+        "jugadores": "F. A. Gomez vs J. Barranco Cosano",
+        "resultado": "2 - 1",
+        "estado": "Finished",
+        "tweets": [
+          "Resultados de Cuartos de final en el Challenger Rio De Janeiro (Brazil) - Qualification: 🇦🇷\n\n🇦🇷 DERBI: Gonza Villanueva le ganó a Santi Rodríguez Taverna por 6-4, 6-7(4), 6-4 en Cuartos.\n\n(1/2) 🧵",
+          "Sigue la lista: 👇\n\n✅ Federico Gómez derrotó a J. Barranco Cosano 🇪🇸 por 6-7(1), 6-4, 7-6(8) en Cuartos.\n\n¡Jornada perfecta para el tenis argentino! 🇦🇷🔥 #ChallengerRioDeJaneiroBrazilQualification\n\n(2/2) 🧵"
+        ]
+      },
+      "12186103": {
+        "event_key": "12186103",
+        "timestamp": "2026-12-11 14:45:46",
+        "torneo": "W15 Mogi das Cruzes",
+        "ronda": "W15 Mogi das Cruzes - Quarter-finals",
+        "jugadores": "S. A. Larraya Guidi vs A. Candiotto",
+        "resultado": "1 - 2",
+        "estado": "Finished",
+        "tweets": [
+          "NO SE PUDO DAR 🇦🇷\n\nS. A. Larraya Guidi perdió ante A. Candiotto 🇧🇷 por 3-6, 7-5 y 6-2 en Cuartos.\n\nDía esquivo. ¡A pasar de página que hay revancha rápido! 🇦🇷 #ITFMogidasCruzes"
         ]
       }
     }
