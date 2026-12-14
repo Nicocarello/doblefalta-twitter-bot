@@ -1,6 +1,6 @@
 {
   "_version": 2,
-  "ultima_actualizacion": "2026-12-12 22:52:30",
+  "ultima_actualizacion": "2026-12-13 22:37:19",
   "dias": {
     "2026-12-05": {
       "12184809": {
@@ -1094,6 +1094,71 @@
         "estado": "Finished",
         "tweets": [
           "Resultados de Semifinales en el ITF M15 Santiago: 🇦🇷\n\n❌ I. Dreycopp cayó ante R. Alujas 🇲🇽 por 6-4, 5-7, 6-1 en Semis.\n❌ R. Valente perdió ante Y. T. Alexandrescou 🇫🇷 por 7-5, 6-1 en Semis.\n\nA recargar energías para lo que viene. ¡Fuerza muchachos! 💪🇦🇷 #ITFSantiago"
+        ]
+      }
+    },
+    "2026-12-13": {
+      "12186336": {
+        "event_key": "12186336",
+        "timestamp": "2026-12-13 22:37:18",
+        "torneo": "Rio De Janeiro (Brazil) - Qualification",
+        "ronda": "Rio de Janeiro - Final",
+        "jugadores": "O. Roca Batalla vs G. Villanueva",
+        "resultado": "2 - 1",
+        "estado": "Finished",
+        "tweets": [
+          "TREMENDO TORNEO, GONZALO VILLANUEVA 🇦🇷👏\n\nGonzalo Villanueva perdió ante O. Roca Batalla 🇪🇸 por 6-3, 6-7(2) y 6-3 en Final.\n\nGran semana metiéndose en la final. ¡A seguir metiendo! 💪🇦🇷 #ChallengerRioDeJaneiroBrazilQualification"
+        ]
+      },
+      "12186343": {
+        "event_key": "12186343",
+        "timestamp": "2026-12-13 22:37:18",
+        "torneo": "M25 Punta Cana 2 (Dominican Republic)",
+        "ronda": "M25 Punta Cana 2 - Final",
+        "jugadores": "J. B. Torres vs I. Gakhov",
+        "resultado": "2 - 0",
+        "estado": "Finished",
+        "tweets": [
+          "🏆 CAMPEÓN J. B. TORRES! 🇦🇷🔥\n\nJ. B. Torres le ganó a I. Gakhov por 6-2 y 6-1 en Final.\n\n¡Semana soñada y trofeo a casa! Salud, campeón. 🏆👏 #ITFPuntaCana2DominicanRepublic"
+        ]
+      },
+      "12186372": {
+        "event_key": "12186372",
+        "timestamp": "2026-12-13 22:37:19",
+        "torneo": "La Paz 2 (Bolivia) - Qualification",
+        "ronda": "La Paz 2 - Semi-finals",
+        "jugadores": "V. Basel vs R. Eldin",
+        "resultado": "2 - 0",
+        "estado": "Finished",
+        "tweets": [
+          "Resultados de Semifinales en la Qualy del Challenger La Paz 2 (Bolivia) - Qualification: 🇦🇷\n\n✅ V. Basel derrotó a R. Eldin 🇫🇷 por 6-2, 6-1 en Semis.\n✅ N. Hollender superó a I. Dellien 🇧🇴 por 6-4, 3-6, 6-4 en Semis.\n\n(1/2) 🧵",
+          "Sigue la lista: 👇\n\n✅ M. Mouilleron Salvo superó a O. A. Solis Encinas 🇧🇴 por 6-2, 2-6, 6-2 en Semis.\n\n¡Jornada perfecta para el tenis argentino! 🇦🇷🔥 #ChallengerLaPaz2BoliviaQualification\n\n(2/2) 🧵"
+        ]
+      },
+      "12186378": {
+        "event_key": "12186378",
+        "timestamp": "2026-12-13 22:37:19",
+        "torneo": "La Paz 2 (Bolivia) - Qualification",
+        "ronda": "La Paz 2 - Semi-finals",
+        "jugadores": "I. Dellien vs N. Hollender",
+        "resultado": "1 - 2",
+        "estado": "Finished",
+        "tweets": [
+          "Resultados de Semifinales en la Qualy del Challenger La Paz 2 (Bolivia) - Qualification: 🇦🇷\n\n✅ V. Basel derrotó a R. Eldin 🇫🇷 por 6-2, 6-1 en Semis.\n✅ N. Hollender superó a I. Dellien 🇧🇴 por 6-4, 3-6, 6-4 en Semis.\n\n(1/2) 🧵",
+          "Sigue la lista: 👇\n\n✅ M. Mouilleron Salvo superó a O. A. Solis Encinas 🇧🇴 por 6-2, 2-6, 6-2 en Semis.\n\n¡Jornada perfecta para el tenis argentino! 🇦🇷🔥 #ChallengerLaPaz2BoliviaQualification\n\n(2/2) 🧵"
+        ]
+      },
+      "12186380": {
+        "event_key": "12186380",
+        "timestamp": "2026-12-13 22:37:19",
+        "torneo": "La Paz 2 (Bolivia) - Qualification",
+        "ronda": "La Paz 2 - Semi-finals",
+        "jugadores": "O. A. Solis Encinas vs M. Mouilleron Salvo",
+        "resultado": "1 - 2",
+        "estado": "Finished",
+        "tweets": [
+          "Resultados de Semifinales en la Qualy del Challenger La Paz 2 (Bolivia) - Qualification: 🇦🇷\n\n✅ V. Basel derrotó a R. Eldin 🇫🇷 por 6-2, 6-1 en Semis.\n✅ N. Hollender superó a I. Dellien 🇧🇴 por 6-4, 3-6, 6-4 en Semis.\n\n(1/2) 🧵",
+          "Sigue la lista: 👇\n\n✅ M. Mouilleron Salvo superó a O. A. Solis Encinas 🇧🇴 por 6-2, 2-6, 6-2 en Semis.\n\n¡Jornada perfecta para el tenis argentino! 🇦🇷🔥 #ChallengerLaPaz2BoliviaQualification\n\n(2/2) 🧵"
         ]
       }
     }
