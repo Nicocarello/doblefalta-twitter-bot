@@ -1,6 +1,6 @@
 {
   "_version": 2,
-  "ultima_actualizacion": "2026-12-14 13:58:33",
+  "ultima_actualizacion": "2026-12-15 04:26:31",
   "dias": {
     "2026-12-06": {
       "12184997": {
@@ -1075,6 +1075,20 @@
         "estado": "Finished",
         "tweets": [
           "SE ESCAPÓ EN EL FINAL 🇦🇷\n\nFelipe de Dios perdió ante B. Perez 🇨🇱 por 6-4 y 7-5 en Final.\n\nA dar vuelta la página y pensar en lo que viene. 💪🇦🇷 #ChallengerLaPaz2BoliviaQualification"
+        ]
+      }
+    },
+    "2026-12-15": {
+      "12186512": {
+        "event_key": "12186512",
+        "timestamp": "2026-12-15 04:26:31",
+        "torneo": "W15 Singapore 5 (Singapore)",
+        "ronda": "W15 Singapore 5 - 1/16-finals",
+        "jugadores": "M. S. Krywoj vs V. Apisah",
+        "resultado": "0 - 2",
+        "estado": "Finished",
+        "tweets": [
+          "FIN DEL CAMINO EN W15 SINGAPORE 5 (SINGAPORE) 🇦🇷\n\nM. S. Krywoj perdió ante V. Apisah por 6-2 y 6-2 en 16avos de final.\n\nNo se pudo dar hoy 🇦🇷 #ITFSingapore5Singapore"
         ]
       }
     }
