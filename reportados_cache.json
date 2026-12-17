@@ -1,6 +1,6 @@
 {
   "_version": 2,
-  "ultima_actualizacion": "2026-12-17 14:02:12",
+  "ultima_actualizacion": "2026-12-17 14:19:06",
   "dias": {
     "2026-12-10": {
       "12185934": {
@@ -830,6 +830,57 @@
         "tweets": [
           "🇦🇷 Resultados de hoy en el ITF M15 Santiago 2:\n\n❌ T. Meneo cayó ante F. Ferrari 🇮🇹 por 6-4, 6-4.\n✅ N. Garcia Longo superó a B. Perez 🇨🇱 por 6-4, 6-1.\n🇦🇷 DERBI: G. Branchetti venció a L. Rocha por 6-4, 5-7, 6-1.\n\n(1/2) 🧵",
           "Sigue la lista: 👇\n\n✅ R. Valente derrotó a M. St. Hilaire 🇨🇦 por 7-5, 7-6(7).\n\nJornada intensa para la legión. Mañana continúa la acción. 🇦🇷 #ITFSantiago2\n\n(2/2) 🧵"
+        ]
+      },
+      "12186820": {
+        "event_key": "12186820",
+        "timestamp": "2026-12-17 14:19:06",
+        "torneo": "Blumenau (Brazil) - Qualification",
+        "ronda": "Blumenau - 1/8-finals",
+        "jugadores": "S. Rodriguez Taverna vs F. Aguilar Cardozo",
+        "resultado": "2 - 0",
+        "estado": "Finished",
+        "tweets": [
+          "🇦🇷 Balance del día en el Challenger Blumenau (Brazil) - Qualification:\n\n✅ Santi Rodríguez Taverna venció a F. Aguilar Cardozo 🇺🇾 por 7-5, 7-6(7) en Octavos.\n❌ T. Cigarran no pudo ante F. Fontes Damorim 🇧🇷 por 6-3, 2-6, 7-6(7) en Octavos.\n\n(1/2) 🧵",
+          "Sigue la lista: 👇\n\n🇦🇷 DERBI: S. De La Fuente derrotó a Gonzalo Villanueva por 6-4, 4-6, 7-5 en Octavos.\n\nJornada intensa para la legión. Mañana continúa la acción. 🇦🇷 #ChallengerBlumenauBrazilQualification\n\n(2/2) 🧵"
+        ]
+      },
+      "12186983": {
+        "event_key": "12186983",
+        "timestamp": "2026-12-17 14:19:06",
+        "torneo": "Blumenau (Brazil) - Qualification",
+        "ronda": "Blumenau - 1/8-finals",
+        "jugadores": "F. Fontes Damorim vs T. Cigarran",
+        "resultado": "2 - 1",
+        "estado": "Finished",
+        "tweets": [
+          "🇦🇷 Balance del día en el Challenger Blumenau (Brazil) - Qualification:\n\n✅ Santi Rodríguez Taverna venció a F. Aguilar Cardozo 🇺🇾 por 7-5, 7-6(7) en Octavos.\n❌ T. Cigarran no pudo ante F. Fontes Damorim 🇧🇷 por 6-3, 2-6, 7-6(7) en Octavos.\n\n(1/2) 🧵",
+          "Sigue la lista: 👇\n\n🇦🇷 DERBI: S. De La Fuente derrotó a Gonzalo Villanueva por 6-4, 4-6, 7-5 en Octavos.\n\nJornada intensa para la legión. Mañana continúa la acción. 🇦🇷 #ChallengerBlumenauBrazilQualification\n\n(2/2) 🧵"
+        ]
+      },
+      "12186984": {
+        "event_key": "12186984",
+        "timestamp": "2026-12-17 14:19:06",
+        "torneo": "Blumenau (Brazil) - Qualification",
+        "ronda": "Blumenau - 1/8-finals",
+        "jugadores": "G. Villanueva vs S. De La Fuente",
+        "resultado": "1 - 2",
+        "estado": "Finished",
+        "tweets": [
+          "🇦🇷 Balance del día en el Challenger Blumenau (Brazil) - Qualification:\n\n✅ Santi Rodríguez Taverna venció a F. Aguilar Cardozo 🇺🇾 por 7-5, 7-6(7) en Octavos.\n❌ T. Cigarran no pudo ante F. Fontes Damorim 🇧🇷 por 6-3, 2-6, 7-6(7) en Octavos.\n\n(1/2) 🧵",
+          "Sigue la lista: 👇\n\n🇦🇷 DERBI: S. De La Fuente derrotó a Gonzalo Villanueva por 6-4, 4-6, 7-5 en Octavos.\n\nJornada intensa para la legión. Mañana continúa la acción. 🇦🇷 #ChallengerBlumenauBrazilQualification\n\n(2/2) 🧵"
+        ]
+      },
+      "12187001": {
+        "event_key": "12187001",
+        "timestamp": "2026-12-17 14:19:06",
+        "torneo": "M25 Lima",
+        "ronda": "M25 Lima - 1/8-finals",
+        "jugadores": "V. Grippo vs M. Plunger",
+        "resultado": "0 - 2",
+        "estado": "Finished",
+        "tweets": [
+          "TROPIEZO EN M25 LIMA 🇦🇷\n\nValentino Grippo cayó ante M. Plunger 🇮🇹 por 6-2 y 7-6(7) en Octavos de final.\n\nDía esquivo. ¡A pasar de página que hay revancha rápido! 🇦🇷 #ITFLima"
         ]
       }
     }
