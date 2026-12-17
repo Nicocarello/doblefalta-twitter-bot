@@ -1,6 +1,6 @@
 {
   "_version": 2,
-  "ultima_actualizacion": "2026-12-16 16:50:16",
+  "ultima_actualizacion": "2026-12-17 13:21:37",
   "dias": {
     "2026-12-09": {
       "12185219": {
@@ -1118,6 +1118,72 @@
         "estado": "Finished",
         "tweets": [
           "¡ENORME VICTORIA! 👏🇦🇷\n\nS. Pesino le ganó a T. Giangrasso por 7-6(8) y 6-3 en 16avos de final.\n\nSólido nivel para meterse en la siguiente instancia 🇦🇷 #ITFLima"
+        ]
+      }
+    },
+    "2026-12-17": {
+      "12187026": {
+        "event_key": "12187026",
+        "timestamp": "2026-12-17 13:21:37",
+        "torneo": "M25 Punta Cana 3 (Dominican Republic)",
+        "ronda": null,
+        "jugadores": "J. Bianchi vs N. Cox",
+        "resultado": "0 - 2",
+        "estado": "Finished",
+        "tweets": [
+          "DESPEDIDA DE M25 PUNTA CANA 3 (DOMINICAN REPUBLIC) 🇦🇷\n\nJ. Bianchi cayó ante N. Cox 🇺🇸 por 6-3 y 6-3 en el ITF M25 Punta Cana 3 (Dominican Republic).\n\nNo se pudo dar hoy 🇦🇷 #ITFPuntaCana3DominicanRepublic"
+        ]
+      },
+      "12187058": {
+        "event_key": "12187058",
+        "timestamp": "2026-12-17 13:21:37",
+        "torneo": "M15 Santiago 2",
+        "ronda": null,
+        "jugadores": "F. Ferrari vs T. Meneo",
+        "resultado": "2 - 0",
+        "estado": "Finished",
+        "tweets": [
+          "🇦🇷 Resultados de hoy en el ITF M15 Santiago 2:\n\n❌ T. Meneo cayó ante F. Ferrari 🇮🇹 por 6-4, 6-4.\n✅ N. Garcia Longo superó a B. Perez 🇨🇱 por 6-4, 6-1.\n🇦🇷 DERBI: G. Branchetti venció a L. Rocha por 6-4, 5-7, 6-1.\n\n(1/2) 🧵",
+          "Sigue la lista: 👇\n\n✅ R. Valente derrotó a M. St. Hilaire 🇨🇦 por 7-5, 7-6(7).\n\nJornada intensa para la legión. Mañana continúa la acción. 🇦🇷 #ITFSantiago2\n\n(2/2) 🧵"
+        ]
+      },
+      "12187059": {
+        "event_key": "12187059",
+        "timestamp": "2026-12-17 13:21:37",
+        "torneo": "M15 Santiago 2",
+        "ronda": null,
+        "jugadores": "N. Garcia Longo vs B. Perez",
+        "resultado": "2 - 0",
+        "estado": "Finished",
+        "tweets": [
+          "🇦🇷 Resultados de hoy en el ITF M15 Santiago 2:\n\n❌ T. Meneo cayó ante F. Ferrari 🇮🇹 por 6-4, 6-4.\n✅ N. Garcia Longo superó a B. Perez 🇨🇱 por 6-4, 6-1.\n🇦🇷 DERBI: G. Branchetti venció a L. Rocha por 6-4, 5-7, 6-1.\n\n(1/2) 🧵",
+          "Sigue la lista: 👇\n\n✅ R. Valente derrotó a M. St. Hilaire 🇨🇦 por 7-5, 7-6(7).\n\nJornada intensa para la legión. Mañana continúa la acción. 🇦🇷 #ITFSantiago2\n\n(2/2) 🧵"
+        ]
+      },
+      "12187060": {
+        "event_key": "12187060",
+        "timestamp": "2026-12-17 13:21:37",
+        "torneo": "M15 Santiago 2",
+        "ronda": null,
+        "jugadores": "L. Rocha vs G. Branchetti",
+        "resultado": "1 - 2",
+        "estado": "Finished",
+        "tweets": [
+          "🇦🇷 Resultados de hoy en el ITF M15 Santiago 2:\n\n❌ T. Meneo cayó ante F. Ferrari 🇮🇹 por 6-4, 6-4.\n✅ N. Garcia Longo superó a B. Perez 🇨🇱 por 6-4, 6-1.\n🇦🇷 DERBI: G. Branchetti venció a L. Rocha por 6-4, 5-7, 6-1.\n\n(1/2) 🧵",
+          "Sigue la lista: 👇\n\n✅ R. Valente derrotó a M. St. Hilaire 🇨🇦 por 7-5, 7-6(7).\n\nJornada intensa para la legión. Mañana continúa la acción. 🇦🇷 #ITFSantiago2\n\n(2/2) 🧵"
+        ]
+      },
+      "12187061": {
+        "event_key": "12187061",
+        "timestamp": "2026-12-17 13:21:37",
+        "torneo": "M15 Santiago 2",
+        "ronda": null,
+        "jugadores": "R. Valente vs M. St. Hilaire",
+        "resultado": "2 - 0",
+        "estado": "Finished",
+        "tweets": [
+          "🇦🇷 Resultados de hoy en el ITF M15 Santiago 2:\n\n❌ T. Meneo cayó ante F. Ferrari 🇮🇹 por 6-4, 6-4.\n✅ N. Garcia Longo superó a B. Perez 🇨🇱 por 6-4, 6-1.\n🇦🇷 DERBI: G. Branchetti venció a L. Rocha por 6-4, 5-7, 6-1.\n\n(1/2) 🧵",
+          "Sigue la lista: 👇\n\n✅ R. Valente derrotó a M. St. Hilaire 🇨🇦 por 7-5, 7-6(7).\n\nJornada intensa para la legión. Mañana continúa la acción. 🇦🇷 #ITFSantiago2\n\n(2/2) 🧵"
         ]
       }
     }
