@@ -1,6 +1,6 @@
 {
   "_version": 2,
-  "ultima_actualizacion": "2026-12-17 14:19:06",
+  "ultima_actualizacion": "2026-12-17 14:44:42",
   "dias": {
     "2026-12-10": {
       "12185934": {
@@ -881,6 +881,30 @@
         "estado": "Finished",
         "tweets": [
           "TROPIEZO EN M25 LIMA 🇦🇷\n\nValentino Grippo cayó ante M. Plunger 🇮🇹 por 6-2 y 7-6(7) en Octavos de final.\n\nDía esquivo. ¡A pasar de página que hay revancha rápido! 🇦🇷 #ITFLima"
+        ]
+      },
+      "12187063": {
+        "event_key": "12187063",
+        "timestamp": "2026-12-17 14:44:42",
+        "torneo": "M15 Santiago 2",
+        "ronda": null,
+        "jugadores": "B. De La Pena vs F. Gay",
+        "resultado": "1 - 2",
+        "estado": "Finished",
+        "tweets": [
+          "🇦🇷 Balance del día en el ITF M15 Santiago 2:\n\n✅ F. Gay superó a B. De La Pena 🇨🇱 por 6-4, 2-6, 7-5.\n❌ V. De Pellegrin perdió ante J. Gschwendtner 🇬🇧 por 7-6, 6-2.\n\nBalance del día en la cancha. ¡A seguir metiendo! 🇦🇷💪 #ITFSantiago2"
+        ]
+      },
+      "12187064": {
+        "event_key": "12187064",
+        "timestamp": "2026-12-17 14:44:42",
+        "torneo": "M15 Santiago 2",
+        "ronda": null,
+        "jugadores": "V. De Pellegrin vs J. Gschwendtner",
+        "resultado": "0 - 2",
+        "estado": "Finished",
+        "tweets": [
+          "🇦🇷 Balance del día en el ITF M15 Santiago 2:\n\n✅ F. Gay superó a B. De La Pena 🇨🇱 por 6-4, 2-6, 7-5.\n❌ V. De Pellegrin perdió ante J. Gschwendtner 🇬🇧 por 7-6, 6-2.\n\nBalance del día en la cancha. ¡A seguir metiendo! 🇦🇷💪 #ITFSantiago2"
         ]
       }
     }
