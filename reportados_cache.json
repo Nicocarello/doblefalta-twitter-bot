@@ -1,6 +1,6 @@
 {
   "_version": 2,
-  "ultima_actualizacion": "2026-12-17 14:44:42",
+  "ultima_actualizacion": "2026-12-17 19:24:44",
   "dias": {
     "2026-12-10": {
       "12185934": {
@@ -905,6 +905,93 @@
         "estado": "Finished",
         "tweets": [
           "🇦🇷 Balance del día en el ITF M15 Santiago 2:\n\n✅ F. Gay superó a B. De La Pena 🇨🇱 por 6-4, 2-6, 7-5.\n❌ V. De Pellegrin perdió ante J. Gschwendtner 🇬🇧 por 7-6, 6-2.\n\nBalance del día en la cancha. ¡A seguir metiendo! 🇦🇷💪 #ITFSantiago2"
+        ]
+      },
+      "12186791": {
+        "event_key": "12186791",
+        "timestamp": "2026-12-17 19:24:43",
+        "torneo": "Blumenau (Brazil) - Qualification",
+        "ronda": "Blumenau - 1/8-finals",
+        "jugadores": "L. J. Rodriguez vs A. Guillen Meza",
+        "resultado": "0 - 1",
+        "estado": "Retired",
+        "tweets": [
+          "🇦🇷 Resultados de hoy en el Challenger Blumenau (Brazil) - Qualification:\n\n❌ L. J. Rodriguez se retiró ante A. Guillen Meza 🇪🇨 (6-4) en Octavos.\n✅ N. Kicker derrotó a V. Orlov 🇺🇦 por 2-6, 7-6(7), 7-6(7) en Octavos.\n\n(1/2) 🧵",
+          "Sigue la lista: 👇\n\n❌ F. Ribero cayó ante E. Ribeiro 🇧🇷 por 7-5, 6-3 en Octavos.\n\nCon una de cal y una de arena, así cerramos la jornada. 🇦🇷 #ChallengerBlumenauBrazilQualification\n\n(2/2) 🧵"
+        ]
+      },
+      "12186819": {
+        "event_key": "12186819",
+        "timestamp": "2026-12-17 19:24:43",
+        "torneo": "Blumenau (Brazil) - Qualification",
+        "ronda": "Blumenau - 1/8-finals",
+        "jugadores": "V. Orlov vs N. Kicker",
+        "resultado": "1 - 2",
+        "estado": "Finished",
+        "tweets": [
+          "🇦🇷 Resultados de hoy en el Challenger Blumenau (Brazil) - Qualification:\n\n❌ L. J. Rodriguez se retiró ante A. Guillen Meza 🇪🇨 (6-4) en Octavos.\n✅ N. Kicker derrotó a V. Orlov 🇺🇦 por 2-6, 7-6(7), 7-6(7) en Octavos.\n\n(1/2) 🧵",
+          "Sigue la lista: 👇\n\n❌ F. Ribero cayó ante E. Ribeiro 🇧🇷 por 7-5, 6-3 en Octavos.\n\nCon una de cal y una de arena, así cerramos la jornada. 🇦🇷 #ChallengerBlumenauBrazilQualification\n\n(2/2) 🧵"
+        ]
+      },
+      "12187054": {
+        "event_key": "12187054",
+        "timestamp": "2026-12-17 19:24:43",
+        "torneo": "Blumenau (Brazil) - Qualification",
+        "ronda": "Blumenau - 1/8-finals",
+        "jugadores": "F. Ribero vs E. Ribeiro",
+        "resultado": "0 - 2",
+        "estado": "Finished",
+        "tweets": [
+          "🇦🇷 Resultados de hoy en el Challenger Blumenau (Brazil) - Qualification:\n\n❌ L. J. Rodriguez se retiró ante A. Guillen Meza 🇪🇨 (6-4) en Octavos.\n✅ N. Kicker derrotó a V. Orlov 🇺🇦 por 2-6, 7-6(7), 7-6(7) en Octavos.\n\n(1/2) 🧵",
+          "Sigue la lista: 👇\n\n❌ F. Ribero cayó ante E. Ribeiro 🇧🇷 por 7-5, 6-3 en Octavos.\n\nCon una de cal y una de arena, así cerramos la jornada. 🇦🇷 #ChallengerBlumenauBrazilQualification\n\n(2/2) 🧵"
+        ]
+      },
+      "12186866": {
+        "event_key": "12186866",
+        "timestamp": "2026-12-17 19:24:44",
+        "torneo": "La Paz 2 (Bolivia) - Qualification",
+        "ronda": "La Paz 2 - 1/8-finals",
+        "jugadores": "V. Aboian vs S. L. Hernandez R.",
+        "resultado": "1 - 2",
+        "estado": "Finished",
+        "tweets": [
+          "FIN DEL CAMINO EN LA PAZ 2 (BOLIVIA) - QUALIFICATION 🇦🇷\n\nV. Aboian no pudo ante S. L. Hernandez R. 🇨🇴 por 1-6, 7-6(9) y 6-2 en Octavos de final.\n\nDía esquivo. ¡A pasar de página que hay revancha rápido! 🇦🇷 #ChallengerLaPaz2BoliviaQualification"
+        ]
+      },
+      "12186878": {
+        "event_key": "12186878",
+        "timestamp": "2026-12-17 19:24:44",
+        "torneo": "W15 Mogi Das Cruzes 2 (Brazil)",
+        "ronda": "W15 Mogi das Cruzes 2 - 1/16-finals",
+        "jugadores": "S. Dias vs J. Estevez",
+        "resultado": "1 - 1",
+        "estado": "Retired",
+        "tweets": [
+          "¡TRIUNFO Y PASE DE RONDA! 🇦🇷\n\nJose Estevez avanzó en 16avos de final tras el retiro de S. Dias 🇧🇷 (3-6, 6-2 y 1-0).\n\n¡Sigue firme en W15 Mogi Das Cruzes 2 (Brazil)! Con todo a la próxima ronda. 👏 #ITFMogiDasCruzes2Brazil"
+        ]
+      },
+      "12187000": {
+        "event_key": "12187000",
+        "timestamp": "2026-12-17 19:24:44",
+        "torneo": "M25 Lima",
+        "ronda": "M25 Lima - 1/8-finals",
+        "jugadores": "J. I. Gallego vs S. Monges",
+        "resultado": "2 - 0",
+        "estado": "Finished",
+        "tweets": [
+          "🇦🇷 Balance del día en el ITF M25 Lima:\n\n✅ J. I. Gallego superó a S. Monges por 6-0, 6-4 en Octavos.\n❌ S. Pesino cayó ante M. Nannelli 🇮🇹 por 6-2, 6-2 en Octavos.\n\nJornada intensa para la legión. Mañana continúa la acción. 🇦🇷 #ITFLima"
+        ]
+      },
+      "12187067": {
+        "event_key": "12187067",
+        "timestamp": "2026-12-17 19:24:44",
+        "torneo": "M25 Lima",
+        "ronda": "M25 Lima - 1/8-finals",
+        "jugadores": "S. Pesino vs M. Nannelli",
+        "resultado": "0 - 2",
+        "estado": "Finished",
+        "tweets": [
+          "🇦🇷 Balance del día en el ITF M25 Lima:\n\n✅ J. I. Gallego superó a S. Monges por 6-0, 6-4 en Octavos.\n❌ S. Pesino cayó ante M. Nannelli 🇮🇹 por 6-2, 6-2 en Octavos.\n\nJornada intensa para la legión. Mañana continúa la acción. 🇦🇷 #ITFLima"
         ]
       }
     }
