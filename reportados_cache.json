@@ -1,6 +1,6 @@
 {
   "_version": 2,
-  "ultima_actualizacion": "2026-12-18 04:52:04",
+  "ultima_actualizacion": "2026-12-18 13:07:23",
   "dias": {
     "2026-12-10": {
       "12185934": {
@@ -1018,6 +1018,42 @@
         "estado": "Finished",
         "tweets": [
           "¡ENORME VICTORIA! 👏🇦🇷\n\nGatica/ Pereira le ganó a Bohrer Martins/ Gomez O'Hayon por 3-6, 6-1 y 11-9 en 4tos.\n\nSólido nivel para meterse en la siguiente instancia 🇦🇷 #ITFPuntaCana3DominicanRepublic"
+        ]
+      },
+      "12187125": {
+        "event_key": "12187125",
+        "timestamp": "2026-12-18 13:07:23",
+        "torneo": "Blumenau (Brazil) - Qualification",
+        "ronda": "Blumenau - Quarter-finals",
+        "jugadores": "S. De La Fuente vs F. Fontes Damorim",
+        "resultado": "2 - 0",
+        "estado": "Finished",
+        "tweets": [
+          "¡A SEMIFINAL, S. DE LA FUENTE! 🇦🇷🔥\n\nS. De La Fuente venció a F. Fontes Damorim 🇧🇷 por 6-0 y 6-2 en 4tos de final.\n\n¡A seguir por este camino! Gran partido 💪🇦🇷 #ChallengerBlumenauBrazilQualification"
+        ]
+      },
+      "12187179": {
+        "event_key": "12187179",
+        "timestamp": "2026-12-18 13:07:23",
+        "torneo": "M15 Santiago 2",
+        "ronda": "M15 Santiago 2 - Quarter-finals",
+        "jugadores": "N. Garcia Longo vs B. Malla",
+        "resultado": "0 - 2",
+        "estado": "Finished",
+        "tweets": [
+          "Resultados de Cuartos de final en el ITF M15 Santiago 2: 🇦🇷\n\n❌ N. Garcia Longo no pudo ante B. Malla 🇨🇱 por 6-0, 6-3 en Cuartos.\n❌ R. Valente no pudo ante J. Gschwendtner 🇬🇧 por 6-2, 6-4 en Cuartos.\n\nNo fue la mejor jornada, a levantar cabeza. 🇦🇷 #ITFSantiago2"
+        ]
+      },
+      "12187180": {
+        "event_key": "12187180",
+        "timestamp": "2026-12-18 13:07:23",
+        "torneo": "M15 Santiago 2",
+        "ronda": "M15 Santiago 2 - Quarter-finals",
+        "jugadores": "R. Valente vs J. Gschwendtner",
+        "resultado": "0 - 2",
+        "estado": "Finished",
+        "tweets": [
+          "Resultados de Cuartos de final en el ITF M15 Santiago 2: 🇦🇷\n\n❌ N. Garcia Longo no pudo ante B. Malla 🇨🇱 por 6-0, 6-3 en Cuartos.\n❌ R. Valente no pudo ante J. Gschwendtner 🇬🇧 por 6-2, 6-4 en Cuartos.\n\nNo fue la mejor jornada, a levantar cabeza. 🇦🇷 #ITFSantiago2"
         ]
       }
     }
