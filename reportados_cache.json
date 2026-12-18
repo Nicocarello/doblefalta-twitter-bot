@@ -1,6 +1,6 @@
 {
   "_version": 2,
-  "ultima_actualizacion": "2026-12-18 13:35:00",
+  "ultima_actualizacion": "2026-12-18 13:54:41",
   "dias": {
     "2026-12-11": {
       "12185885": {
@@ -964,6 +964,42 @@
         "estado": "Finished",
         "tweets": [
           "Resultados de Cuartos de final en el ITF M15 Santiago 2: 🇦🇷\n\n❌ N. Garcia Longo no pudo ante B. Malla 🇨🇱 por 6-0, 6-3 en Cuartos.\n❌ R. Valente no pudo ante J. Gschwendtner 🇬🇧 por 6-2, 6-4 en Cuartos.\n\nNo fue la mejor jornada, a levantar cabeza. 🇦🇷 #ITFSantiago2"
+        ]
+      },
+      "12187149": {
+        "event_key": "12187149",
+        "timestamp": "2026-12-18 13:54:41",
+        "torneo": "M25 Lima",
+        "ronda": "M25 Lima - Quarter-finals",
+        "jugadores": "J. I. Gallego vs M. Plunger",
+        "resultado": "2 - 0",
+        "estado": "Finished",
+        "tweets": [
+          "¡GRAN PASO EN M25 LIMA! 🇦🇷💪\n\nJ. I. Gallego derrotó a M. Plunger 🇮🇹 por 6-0 y 7-6(7) en Cuartos.\n\nSólido nivel para meterse en la siguiente instancia 🇦🇷 #ITFLima"
+        ]
+      },
+      "12187177": {
+        "event_key": "12187177",
+        "timestamp": "2026-12-18 13:54:41",
+        "torneo": "M15 Santiago 2",
+        "ronda": "M15 Santiago 2 - Quarter-finals",
+        "jugadores": "G. Branchetti vs L. Zapp",
+        "resultado": "2 - 0",
+        "estado": "Finished",
+        "tweets": [
+          "¡GRAN PASO EN M15 SANTIAGO 2! 🇦🇷💪\n\nG. Branchetti derrotó a L. Zapp 🇺🇸 por 7-6(7) y 7-6(7) en 4tos de final.\n\nSólido nivel para meterse en la siguiente instancia 🇦🇷 #ITFSantiago2"
+        ]
+      },
+      "12187212": {
+        "event_key": "12187212",
+        "timestamp": "2026-12-18 13:54:41",
+        "torneo": "W15 Mogi Das Cruzes 2 (Brazil)",
+        "ronda": "W15 Mogi das Cruzes 2 - 1/8-finals",
+        "jugadores": "K. Rodrigues vs J. Estevez",
+        "resultado": "0 - 2",
+        "estado": "Finished",
+        "tweets": [
+          "¡ENORME VICTORIA! 👏🇦🇷\n\nJose Estevez superó a K. Rodrigues por 6-0 y 6-0 en 8vos.\n\n¡A seguir por este camino! Gran partido 💪🇦🇷 #ITFMogiDasCruzes2Brazil"
         ]
       }
     }
