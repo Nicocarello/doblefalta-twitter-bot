@@ -1,6 +1,6 @@
 {
   "_version": 2,
-  "ultima_actualizacion": "2026-12-18 14:28:44",
+  "ultima_actualizacion": "2026-12-18 18:53:33",
   "dias": {
     "2026-12-11": {
       "12185885": {
@@ -1012,6 +1012,121 @@
         "estado": "Finished",
         "tweets": [
           "¡GRAN PASO EN M15 SANTIAGO 2! 🇦🇷💪\n\nF. Gay venció a F. Ferrari 🇮🇹 por 7-5, 4-6 y 7-6(7) en 4tos de final.\n\nPartidazo y pasaje a la próxima ronda. ¡Vamos con todo! 💪🔥 #ITFSantiago2"
+        ]
+      },
+      "12187018": {
+        "event_key": "12187018",
+        "timestamp": "2026-12-18 18:53:32",
+        "torneo": "La Paz 2 (Bolivia) - Qualification",
+        "ronda": "La Paz 2 - Quarter-finals",
+        "jugadores": "B. Fernandez vs L. E. Ambrogi",
+        "resultado": "2 - 1",
+        "estado": "Finished",
+        "tweets": [
+          "Resultados de Cuartos de final en el Challenger La Paz 2 (Bolivia) - Qualification: 🇦🇷\n\n❌ L. E. Ambrogi cayó ante B. Fernandez 🇧🇷 por 6-3, 1-6, 7-6(8) en Cuartos.\n\n(1/2) 🧵",
+          "Sigue la lista: 👇\n\n✅ Juan Pablo Ficovich derrotó a L. C. Alvarez Valdes 🇲🇽 por 6-4, 3-6, 6-1 en Cuartos.\n\nBalance del día en la cancha. ¡A seguir metiendo! 🇦🇷💪 #ChallengerLaPaz2BoliviaQualification\n\n(2/2) 🧵"
+        ]
+      },
+      "12187047": {
+        "event_key": "12187047",
+        "timestamp": "2026-12-18 18:53:32",
+        "torneo": "La Paz 2 (Bolivia) - Qualification",
+        "ronda": "La Paz 2 - Quarter-finals",
+        "jugadores": "J. P. Ficovich vs L. C. Alvarez Valdes",
+        "resultado": "2 - 1",
+        "estado": "Finished",
+        "tweets": [
+          "Resultados de Cuartos de final en el Challenger La Paz 2 (Bolivia) - Qualification: 🇦🇷\n\n❌ L. E. Ambrogi cayó ante B. Fernandez 🇧🇷 por 6-3, 1-6, 7-6(8) en Cuartos.\n\n(1/2) 🧵",
+          "Sigue la lista: 👇\n\n✅ Juan Pablo Ficovich derrotó a L. C. Alvarez Valdes 🇲🇽 por 6-4, 3-6, 6-1 en Cuartos.\n\nBalance del día en la cancha. ¡A seguir metiendo! 🇦🇷💪 #ChallengerLaPaz2BoliviaQualification\n\n(2/2) 🧵"
+        ]
+      },
+      "12187182": {
+        "event_key": "12187182",
+        "timestamp": "2026-12-18 18:53:32",
+        "torneo": "Blumenau (Brazil) - Qualification",
+        "ronda": "Blumenau - Quarter-finals",
+        "jugadores": "A. Guillen Meza vs S. Rodriguez Taverna",
+        "resultado": "2 - 0",
+        "estado": "Finished",
+        "tweets": [
+          "Resultados de Cuartos de final en el Challenger Blumenau (Brazil) - Qualification: 🇦🇷\n\n❌ Santi Taverna no pudo ante A. Guillen Meza 🇪🇨 por 6-4, 7-6(7) en Cuartos.\n\n(1/2) 🧵",
+          "Sigue la lista: 👇\n\n✅ N. Kicker le ganó a P. Boscardin Dias 🇧🇷 por 4-6, 6-2, 6-3 en Cuartos.\n\nBalance del día en la cancha. ¡A seguir metiendo! 🇦🇷💪 #ChallengerBlumenauBrazilQualification\n\n(2/2) 🧵"
+        ]
+      },
+      "12187191": {
+        "event_key": "12187191",
+        "timestamp": "2026-12-18 18:53:32",
+        "torneo": "Blumenau (Brazil) - Qualification",
+        "ronda": "Blumenau - Quarter-finals",
+        "jugadores": "P. Boscardin Dias vs N. Kicker",
+        "resultado": "1 - 2",
+        "estado": "Finished",
+        "tweets": [
+          "Resultados de Cuartos de final en el Challenger Blumenau (Brazil) - Qualification: 🇦🇷\n\n❌ Santi Taverna no pudo ante A. Guillen Meza 🇪🇨 por 6-4, 7-6(7) en Cuartos.\n\n(1/2) 🧵",
+          "Sigue la lista: 👇\n\n✅ N. Kicker le ganó a P. Boscardin Dias 🇧🇷 por 4-6, 6-2, 6-3 en Cuartos.\n\nBalance del día en la cancha. ¡A seguir metiendo! 🇦🇷💪 #ChallengerBlumenauBrazilQualification\n\n(2/2) 🧵"
+        ]
+      },
+      "12187198": {
+        "event_key": "12187198",
+        "timestamp": "2026-12-18 18:53:32",
+        "torneo": "W35 Lima (Peru)",
+        "ronda": "W35 Lima - Quarter-finals",
+        "jugadores": "L. M. Cinalli vs M. Vogt",
+        "resultado": "2 - 0",
+        "estado": "Finished",
+        "tweets": [
+          "¡A SEMIFINAL, LUNA CINALLI! 🇦🇷🔥\n\nLuna Cinalli superó a M. Vogt 🇩🇪 por 6-3 y 6-4 en Cuartos de final.\n\nTerrible partido 💪🇦🇷 #ITFLimaPeru"
+        ]
+      },
+      "12187205": {
+        "event_key": "12187205",
+        "timestamp": "2026-12-18 18:53:33",
+        "torneo": "W15 Mogi Das Cruzes 2 (Brazil)",
+        "ronda": "W15 Mogi das Cruzes 2 - 1/8-finals",
+        "jugadores": "L. Garcia Vidal vs A. V. Gobbi Monllau",
+        "resultado": "2 - 1",
+        "estado": "Finished",
+        "tweets": [
+          "Resultados de Cuartos de final en el ITF W15 Mogi Das Cruzes 2 (Brazil): 🇦🇷\n\n❌ A. V. Gobbi Monllau no pudo ante L. Garcia Vidal 🇧🇷 por 4-6, 6-4, 6-2 en Octavos.\n✅ S. A. Larraya Guidi le ganó a B. Nahmias Melo Rodrigues 🇧🇷 por 6-0, 6-4 en Octavos.\n\n(1/2) 🧵",
+          "Sigue la lista: 👇\n\n✅ Jose Estevez derrotó a L. Hrda 🇩🇪 por 6-2, 6-2 en Cuartos.\n\nBalance del día en la cancha. ¡A seguir metiendo! 🇦🇷💪 #ITFMogiDasCruzes2Brazil\n\n(2/2) 🧵"
+        ]
+      },
+      "12187211": {
+        "event_key": "12187211",
+        "timestamp": "2026-12-18 18:53:33",
+        "torneo": "W15 Mogi Das Cruzes 2 (Brazil)",
+        "ronda": "W15 Mogi das Cruzes 2 - 1/8-finals",
+        "jugadores": "B. Nahmias Melo Rodrigues vs S. A. Larraya Guidi",
+        "resultado": "0 - 2",
+        "estado": "Finished",
+        "tweets": [
+          "Resultados de Cuartos de final en el ITF W15 Mogi Das Cruzes 2 (Brazil): 🇦🇷\n\n❌ A. V. Gobbi Monllau no pudo ante L. Garcia Vidal 🇧🇷 por 4-6, 6-4, 6-2 en Octavos.\n✅ S. A. Larraya Guidi le ganó a B. Nahmias Melo Rodrigues 🇧🇷 por 6-0, 6-4 en Octavos.\n\n(1/2) 🧵",
+          "Sigue la lista: 👇\n\n✅ Jose Estevez derrotó a L. Hrda 🇩🇪 por 6-2, 6-2 en Cuartos.\n\nBalance del día en la cancha. ¡A seguir metiendo! 🇦🇷💪 #ITFMogiDasCruzes2Brazil\n\n(2/2) 🧵"
+        ]
+      },
+      "12187254": {
+        "event_key": "12187254",
+        "timestamp": "2026-12-18 18:53:33",
+        "torneo": "W15 Mogi Das Cruzes 2 (Brazil)",
+        "ronda": "W15 Mogi das Cruzes 2 - Quarter-finals",
+        "jugadores": "L. Hrda vs J. Estevez",
+        "resultado": "0 - 2",
+        "estado": "Finished",
+        "tweets": [
+          "Resultados de Cuartos de final en el ITF W15 Mogi Das Cruzes 2 (Brazil): 🇦🇷\n\n❌ A. V. Gobbi Monllau no pudo ante L. Garcia Vidal 🇧🇷 por 4-6, 6-4, 6-2 en Octavos.\n✅ S. A. Larraya Guidi le ganó a B. Nahmias Melo Rodrigues 🇧🇷 por 6-0, 6-4 en Octavos.\n\n(1/2) 🧵",
+          "Sigue la lista: 👇\n\n✅ Jose Estevez derrotó a L. Hrda 🇩🇪 por 6-2, 6-2 en Cuartos.\n\nBalance del día en la cancha. ¡A seguir metiendo! 🇦🇷💪 #ITFMogiDasCruzes2Brazil\n\n(2/2) 🧵"
+        ]
+      },
+      "12187217": {
+        "event_key": "12187217",
+        "timestamp": "2026-12-18 18:53:33",
+        "torneo": "W50 Punta Cana 3 (Dominican Republic)",
+        "ronda": "W50 Punta Cana 3 - Semi-finals",
+        "jugadores": "Berlanga Bandera/ Garcia vs Gatica/ Pereira",
+        "resultado": "1 - 2",
+        "estado": "Finished",
+        "tweets": [
+          "¡GRAN PASO EN W50 PUNTA CANA 3 (DOMINICAN REPUBLIC)! 🇦🇷💪\n\nGatica/ Pereira superó a Berlanga Bandera/ Garcia por 3-6, 6-3 y 10-0 en Semis.\n\nTerrible partido 💪🇦🇷 #ITFPuntaCana3DominicanRepublic"
         ]
       }
     }
