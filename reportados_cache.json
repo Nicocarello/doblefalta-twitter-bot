@@ -1,6 +1,6 @@
 {
   "_version": 2,
-  "ultima_actualizacion": "2026-12-18 13:54:41",
+  "ultima_actualizacion": "2026-12-18 14:28:44",
   "dias": {
     "2026-12-11": {
       "12185885": {
@@ -1000,6 +1000,18 @@
         "estado": "Finished",
         "tweets": [
           "¡ENORME VICTORIA! 👏🇦🇷\n\nJose Estevez superó a K. Rodrigues por 6-0 y 6-0 en 8vos.\n\n¡A seguir por este camino! Gran partido 💪🇦🇷 #ITFMogiDasCruzes2Brazil"
+        ]
+      },
+      "12187178": {
+        "event_key": "12187178",
+        "timestamp": "2026-12-18 14:28:44",
+        "torneo": "M15 Santiago 2",
+        "ronda": "M15 Santiago 2 - Quarter-finals",
+        "jugadores": "F. Ferrari vs F. Gay",
+        "resultado": "1 - 2",
+        "estado": "Finished",
+        "tweets": [
+          "¡GRAN PASO EN M15 SANTIAGO 2! 🇦🇷💪\n\nF. Gay venció a F. Ferrari 🇮🇹 por 7-5, 4-6 y 7-6(7) en 4tos de final.\n\nPartidazo y pasaje a la próxima ronda. ¡Vamos con todo! 💪🔥 #ITFSantiago2"
         ]
       }
     }
