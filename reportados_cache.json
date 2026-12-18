@@ -1,6 +1,6 @@
 {
   "_version": 2,
-  "ultima_actualizacion": "2026-12-17 22:41:08",
+  "ultima_actualizacion": "2026-12-18 04:52:04",
   "dias": {
     "2026-12-10": {
       "12185934": {
@@ -1004,6 +1004,20 @@
         "estado": "Finished",
         "tweets": [
           "¡A CUARTOS, LUNA CINALLI! 🇦🇷🔥\n\nLuna Cinalli se impuso ante A. Xu 🇺🇸 por 6-4 y 7-6(7) en 8vos.\n\n¡A seguir por este camino! Gran partido 💪🇦🇷 #ITFLimaPeru"
+        ]
+      }
+    },
+    "2026-12-18": {
+      "12187051": {
+        "event_key": "12187051",
+        "timestamp": "2026-12-18 04:52:04",
+        "torneo": "W50 Punta Cana 3 (Dominican Republic)",
+        "ronda": "W50 Punta Cana 3 - Quarter-finals",
+        "jugadores": "Gatica/ Pereira vs Bohrer Martins/ Gomez O'Hayon",
+        "resultado": "2 - 1",
+        "estado": "Finished",
+        "tweets": [
+          "¡ENORME VICTORIA! 👏🇦🇷\n\nGatica/ Pereira le ganó a Bohrer Martins/ Gomez O'Hayon por 3-6, 6-1 y 11-9 en 4tos.\n\nSólido nivel para meterse en la siguiente instancia 🇦🇷 #ITFPuntaCana3DominicanRepublic"
         ]
       }
     }
