@@ -1,6 +1,6 @@
 {
   "_version": 2,
-  "ultima_actualizacion": "2026-12-19 13:37:53",
+  "ultima_actualizacion": "2026-12-19 14:15:00",
   "dias": {
     "2026-12-12": {
       "12186197": {
@@ -1149,6 +1149,18 @@
         "estado": "Finished",
         "tweets": [
           "¡GRAN PASO EN W15 MOGI DAS CRUZES 2 (BRAZIL)! 🇦🇷💪\n\nJosefina Estevez superó a A. Candiotto 🇧🇷 por 7-6(9) y 6-0 en el ITF W15 Mogi Das Cruzes 2 (Brazil).\n\nTerrible partido 💪🇦🇷 #ITFMogiDasCruzes2Brazil"
+        ]
+      },
+      "12187304": {
+        "event_key": "12187304",
+        "timestamp": "2026-12-19 14:15:00",
+        "torneo": "W15 Mogi Das Cruzes 2 (Brazil)",
+        "ronda": null,
+        "jugadores": "M. Tona vs S. A. Larraya Guidi",
+        "resultado": "0 - 1",
+        "estado": "Retired",
+        "tweets": [
+          "¡TRIUNFO Y PASE DE RONDA! 🇦🇷\n\nS. A. Larraya Guidi avanzó en el ITF W15 Mogi Das Cruzes 2 (Brazil) tras el retiro de M. Tona 🇮🇹 (6-4).\n\n¡Sigue firme en W15 Mogi Das Cruzes 2 (Brazil)! Con todo a la próxima ronda. 👏 #ITFMogiDasCruzes2Brazil"
         ]
       }
     }
