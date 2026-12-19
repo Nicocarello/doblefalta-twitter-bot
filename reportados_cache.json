@@ -1,6 +1,6 @@
 {
   "_version": 2,
-  "ultima_actualizacion": "2026-12-19 13:01:25",
+  "ultima_actualizacion": "2026-12-19 13:37:53",
   "dias": {
     "2026-12-12": {
       "12186197": {
@@ -1137,6 +1137,18 @@
         "estado": "Finished",
         "tweets": [
           "TREMENDO TORNEO, GATICA/ PEREIRA 🇦🇷👏\n\nGatica/ Pereira cayó ante Maduzzi/ Zantedeschi por 6-4 y 6-4 en Final.\n\nNo se dio el título, pero enorme semana. ¡A no aflojar! 💪🇦🇷 #ITFPuntaCana3DominicanRepublic"
+        ]
+      },
+      "12187303": {
+        "event_key": "12187303",
+        "timestamp": "2026-12-19 13:37:53",
+        "torneo": "W15 Mogi Das Cruzes 2 (Brazil)",
+        "ronda": null,
+        "jugadores": "J. Estevez vs A. Candiotto",
+        "resultado": "2 - 0",
+        "estado": "Finished",
+        "tweets": [
+          "¡GRAN PASO EN W15 MOGI DAS CRUZES 2 (BRAZIL)! 🇦🇷💪\n\nJosefina Estevez superó a A. Candiotto 🇧🇷 por 7-6(9) y 6-0 en el ITF W15 Mogi Das Cruzes 2 (Brazil).\n\nTerrible partido 💪🇦🇷 #ITFMogiDasCruzes2Brazil"
         ]
       }
     }
