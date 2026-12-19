@@ -1,6 +1,6 @@
 {
   "_version": 2,
-  "ultima_actualizacion": "2026-12-18 18:53:33",
+  "ultima_actualizacion": "2026-12-19 04:32:39",
   "dias": {
     "2026-12-11": {
       "12185885": {
@@ -1127,6 +1127,20 @@
         "estado": "Finished",
         "tweets": [
           "¡GRAN PASO EN W50 PUNTA CANA 3 (DOMINICAN REPUBLIC)! 🇦🇷💪\n\nGatica/ Pereira superó a Berlanga Bandera/ Garcia por 3-6, 6-3 y 10-0 en Semis.\n\nTerrible partido 💪🇦🇷 #ITFPuntaCana3DominicanRepublic"
+        ]
+      }
+    },
+    "2026-12-19": {
+      "12187269": {
+        "event_key": "12187269",
+        "timestamp": "2026-12-19 04:32:39",
+        "torneo": "W15 Mogi Das Cruzes 2 (Brazil)",
+        "ronda": "W15 Mogi das Cruzes 2 - Quarter-finals",
+        "jugadores": "J. Konishi Silva vs S. A. Larraya Guidi",
+        "resultado": "0 - 2",
+        "estado": "Finished",
+        "tweets": [
+          "¡A SEMIFINAL, S. A. LARRAYA GUIDI! 🇦🇷🔥\n\nS. A. Larraya Guidi se impuso ante J. Konishi Silva 🇧🇷 por 6-1 y 6-2 en 4tos.\n\nTerrible partido 💪🇦🇷 #ITFMogiDasCruzes2Brazil"
         ]
       }
     }
