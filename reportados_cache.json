@@ -1,6 +1,6 @@
 {
   "_version": 2,
-  "ultima_actualizacion": "2026-12-19 14:15:00",
+  "ultima_actualizacion": "2026-12-19 14:30:11",
   "dias": {
     "2026-12-12": {
       "12186197": {
@@ -1161,6 +1161,30 @@
         "estado": "Retired",
         "tweets": [
           "¡TRIUNFO Y PASE DE RONDA! 🇦🇷\n\nS. A. Larraya Guidi avanzó en el ITF W15 Mogi Das Cruzes 2 (Brazil) tras el retiro de M. Tona 🇮🇹 (6-4).\n\n¡Sigue firme en W15 Mogi Das Cruzes 2 (Brazil)! Con todo a la próxima ronda. 👏 #ITFMogiDasCruzes2Brazil"
+        ]
+      },
+      "12187256": {
+        "event_key": "12187256",
+        "timestamp": "2026-12-19 14:30:11",
+        "torneo": "Blumenau (Brazil) - Qualification",
+        "ronda": "Blumenau - Semi-finals",
+        "jugadores": "N. Kicker vs S. De La Fuente",
+        "resultado": "2 - 0",
+        "estado": "Finished",
+        "tweets": [
+          "🇦🇷 ¡FESTEJA N. KICKER EN EL DUELO DE COMPATRIOTAS! 🔥\n\nEn un gran cruce argentino en Semifinales, N. Kicker derrotó a S. De La Fuente por 7-6(7) y 6-2.\n\n¡Gran partido de ambos compatriotas! 👏 #ChallengerBlumenauBrazilQualification"
+        ]
+      },
+      "12187288": {
+        "event_key": "12187288",
+        "timestamp": "2026-12-19 14:30:11",
+        "torneo": "W35 Lima (Peru)",
+        "ronda": "W35 Lima - Semi-finals",
+        "jugadores": "L. M. Cinalli vs G. Ce",
+        "resultado": "0 - 2",
+        "estado": "Finished",
+        "tweets": [
+          "DESPEDIDA DE W35 LIMA (PERU) 🇦🇷\n\nLuli Cinalli no pudo ante G. Ce 🇧🇷 por 6-4 y 6-1 en Semifinales.\n\nSe luchó hasta el final. ¡A levantar la cabeza y seguir! 🇦🇷 #ITFLimaPeru"
         ]
       }
     }
