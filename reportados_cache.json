@@ -1,6 +1,6 @@
 {
   "_version": 2,
-  "ultima_actualizacion": "2026-12-19 12:40:05",
+  "ultima_actualizacion": "2026-12-19 13:01:25",
   "dias": {
     "2026-12-12": {
       "12186197": {
@@ -1101,6 +1101,42 @@
         "estado": "Finished",
         "tweets": [
           "¡A SEMIFINAL, S. A. LARRAYA GUIDI! 🇦🇷🔥\n\nS. A. Larraya Guidi se impuso ante J. Konishi Silva 🇧🇷 por 6-1 y 6-2 en 4tos.\n\nTerrible partido 💪🇦🇷 #ITFMogiDasCruzes2Brazil"
+        ]
+      },
+      "12187281": {
+        "event_key": "12187281",
+        "timestamp": "2026-12-19 13:01:25",
+        "torneo": "M15 Santiago 2",
+        "ronda": "M15 Santiago 2 - Semi-finals",
+        "jugadores": "G. Branchetti vs J. Gschwendtner",
+        "resultado": "0 - 2",
+        "estado": "Finished",
+        "tweets": [
+          "Resultados de Semifinales en el ITF M15 Santiago 2: 🇦🇷\n\n❌ G. Branchetti perdió ante J. Gschwendtner 🇬🇧 por 6-2, 6-4 en Semis.\n❌ F. Gay no pudo ante B. Malla 🇨🇱 por 6-3, 7-5 en Semis.\n\nDía difícil en los resultados, pero siempre bancando a los nuestros 🇦🇷 #ITFSantiago2"
+        ]
+      },
+      "12187282": {
+        "event_key": "12187282",
+        "timestamp": "2026-12-19 13:01:25",
+        "torneo": "M15 Santiago 2",
+        "ronda": "M15 Santiago 2 - Semi-finals",
+        "jugadores": "F. Gay vs B. Malla",
+        "resultado": "0 - 2",
+        "estado": "Finished",
+        "tweets": [
+          "Resultados de Semifinales en el ITF M15 Santiago 2: 🇦🇷\n\n❌ G. Branchetti perdió ante J. Gschwendtner 🇬🇧 por 6-2, 6-4 en Semis.\n❌ F. Gay no pudo ante B. Malla 🇨🇱 por 6-3, 7-5 en Semis.\n\nDía difícil en los resultados, pero siempre bancando a los nuestros 🇦🇷 #ITFSantiago2"
+        ]
+      },
+      "12187290": {
+        "event_key": "12187290",
+        "timestamp": "2026-12-19 13:01:25",
+        "torneo": "W50 Punta Cana 3 (Dominican Republic)",
+        "ronda": "W50 Punta Cana 3 - Final",
+        "jugadores": "Maduzzi/ Zantedeschi vs Gatica/ Pereira",
+        "resultado": "2 - 0",
+        "estado": "Finished",
+        "tweets": [
+          "TREMENDO TORNEO, GATICA/ PEREIRA 🇦🇷👏\n\nGatica/ Pereira cayó ante Maduzzi/ Zantedeschi por 6-4 y 6-4 en Final.\n\nNo se dio el título, pero enorme semana. ¡A no aflojar! 💪🇦🇷 #ITFPuntaCana3DominicanRepublic"
         ]
       }
     }
