@@ -1,6 +1,6 @@
 {
   "_version": 2,
-  "ultima_actualizacion": "2026-12-20 13:55:58",
+  "ultima_actualizacion": "2026-12-20 18:20:27",
   "dias": {
     "2026-12-13": {
       "12186336": {
@@ -1173,6 +1173,18 @@
         "estado": "Finished",
         "tweets": [
           "SE ESCAPÓ EN LA DEFINICIÓN 🇦🇷\n\nN. Kicker perdió ante O. Roca Batalla 🇪🇸 por 4-6, 6-3 y 6-3 en Final.\n\nSe escapó en el cierre, pero fue un torneazo. ¡Frente bien alta! 👏🇦🇷 #ChallengerBlumenauBrazilQualification"
+        ]
+      },
+      "12187328": {
+        "event_key": "12187328",
+        "timestamp": "2026-12-20 18:20:27",
+        "torneo": "La Paz 2 (Bolivia) - Qualification",
+        "ronda": "La Paz 2 - Final",
+        "jugadores": "M. Alves vs J. P. Ficovich",
+        "resultado": "1 - 2",
+        "estado": "Finished",
+        "tweets": [
+          "🏆 CAMPEÓN JUAMPI FICOVICH! 🇦🇷🔥\n\nJuampi Ficovich superó a M. Alves 🇧🇷 por 3-6, 6-3 y 6-2 en Final.\n\nCátedra de tenis en la final para levantar el título. ¡Enorme! 🏆🔥 #ChallengerLaPaz2BoliviaQualification"
         ]
       }
     }
