@@ -1,6 +1,6 @@
 {
   "_version": 2,
-  "ultima_actualizacion": "2026-12-20 12:55:07",
+  "ultima_actualizacion": "2026-12-20 13:17:10",
   "dias": {
     "2026-12-13": {
       "12186336": {
@@ -1147,6 +1147,20 @@
         "estado": "Finished",
         "tweets": [
           "NO SE PUDO DAR 🇦🇷\n\nJ. I. Gallego no pudo ante V. A. Darderi 🇮🇹 por 7-6(9), 5-7 y 7-6(7) en Semifinales.\n\nA dar vuelta la página y pensar en lo que viene. 💪🇦🇷 #ITFLima"
+        ]
+      }
+    },
+    "2026-12-20": {
+      "12187329": {
+        "event_key": "12187329",
+        "timestamp": "2026-12-20 13:17:10",
+        "torneo": "W15 Mogi Das Cruzes 2 (Brazil)",
+        "ronda": "W15 Mogi das Cruzes 2 - Final",
+        "jugadores": "S. A. Larraya Guidi vs J. Estevez",
+        "resultado": "2 - 1",
+        "estado": "Finished",
+        "tweets": [
+          "🇦🇷 ¡FESTEJA S. A. LARRAYA GUIDI EN EL DUELO DE COMPATRIOTAS! 🔥\n\nEn un gran cruce argentino en Final, S. A. Larraya Guidi venció a Josefina Estevez por 2-6, 6-2 y 6-0.\n\n¡Gran partido de ambos compatriotas! 👏 #ITFMogiDasCruzes2Brazil"
         ]
       }
     }
