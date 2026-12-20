@@ -1,69 +1,7 @@
 {
   "_version": 2,
-  "ultima_actualizacion": "2026-12-19 17:29:51",
+  "ultima_actualizacion": "2026-12-20 12:55:07",
   "dias": {
-    "2026-12-12": {
-      "12186197": {
-        "event_key": "12186197",
-        "timestamp": "2026-12-12 13:37:54",
-        "torneo": "Rio De Janeiro (Brazil) - Qualification",
-        "ronda": "Rio de Janeiro - Semi-finals",
-        "jugadores": "G. Villanueva vs F. A. Gomez",
-        "resultado": "1 - 0",
-        "estado": "Retired",
-        "tweets": [
-          "🇦🇷 DERBI: ¡AVANZA GONZALO VILLANUEVA TRAS RETIRO!\n\nGonzalo Villanueva avanzó en Semis tras el retiro de Fede Gómez (6-3 y 2-0).\n\n¡Gran partido de ambos compatriotas! 👏 #ChallengerRioDeJaneiroBrazilQualification"
-        ]
-      },
-      "12186201": {
-        "event_key": "12186201",
-        "timestamp": "2026-12-12 22:52:30",
-        "torneo": "M25 Punta Cana 2 (Dominican Republic)",
-        "ronda": "M25 Punta Cana 2 - Semi-finals",
-        "jugadores": "J. B. Torres vs N. Mashtakov",
-        "resultado": "2 - 1",
-        "estado": "Finished",
-        "tweets": [
-          "¡ENORME VICTORIA! 👏🇦🇷\n\nJ. B. Torres le ganó a N. Mashtakov 🇺🇦 por 6-3, 4-6 y 6-2 en Semis.\n\n¡A seguir por este camino! Gran partido 💪🇦🇷 #ITFPuntaCana2DominicanRepublic"
-        ]
-      },
-      "12186211": {
-        "event_key": "12186211",
-        "timestamp": "2026-12-12 22:52:30",
-        "torneo": "La Paz (Bolivia) - Qualification",
-        "ronda": "La Paz - Semi-finals",
-        "jugadores": "L. Andrade da Silva vs L. E. Ambrogi",
-        "resultado": "2 - 0",
-        "estado": "Finished",
-        "tweets": [
-          "FIN DEL CAMINO EN LA PAZ (BOLIVIA) - QUALIFICATION 🇦🇷\n\nL. E. Ambrogi perdió ante L. Andrade da Silva 🇧🇷 por 7-6(7) y 7-6(7) en Semifinales.\n\nNo se pudo dar hoy 🇦🇷 #ChallengerLaPazBoliviaQualification"
-        ]
-      },
-      "12186238": {
-        "event_key": "12186238",
-        "timestamp": "2026-12-12 22:52:30",
-        "torneo": "M15 Santiago",
-        "ronda": "M15 Santiago - Semi-finals",
-        "jugadores": "I. Dreycopp vs R. Alujas",
-        "resultado": "1 - 2",
-        "estado": "Finished",
-        "tweets": [
-          "Resultados de Semifinales en el ITF M15 Santiago: 🇦🇷\n\n❌ I. Dreycopp cayó ante R. Alujas 🇲🇽 por 6-4, 5-7, 6-1 en Semis.\n❌ R. Valente perdió ante Y. T. Alexandrescou 🇫🇷 por 7-5, 6-1 en Semis.\n\nA recargar energías para lo que viene. ¡Fuerza muchachos! 💪🇦🇷 #ITFSantiago"
-        ]
-      },
-      "12186239": {
-        "event_key": "12186239",
-        "timestamp": "2026-12-12 22:52:30",
-        "torneo": "M15 Santiago",
-        "ronda": "M15 Santiago - Semi-finals",
-        "jugadores": "R. Valente vs Y. T. Alexandrescou",
-        "resultado": "0 - 2",
-        "estado": "Finished",
-        "tweets": [
-          "Resultados de Semifinales en el ITF M15 Santiago: 🇦🇷\n\n❌ I. Dreycopp cayó ante R. Alujas 🇲🇽 por 6-4, 5-7, 6-1 en Semis.\n❌ R. Valente perdió ante Y. T. Alexandrescou 🇫🇷 por 7-5, 6-1 en Semis.\n\nA recargar energías para lo que viene. ¡Fuerza muchachos! 💪🇦🇷 #ITFSantiago"
-        ]
-      }
-    },
     "2026-12-13": {
       "12186336": {
         "event_key": "12186336",
